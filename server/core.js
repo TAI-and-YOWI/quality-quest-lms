@@ -1,9 +1,10 @@
 // All LMS rules live here. No framework and no Node-only imports, so the same code runs on Vercel,
 // in the tests and inside the browser demo. Everything outside is injected through `deps`.
-import { MODULE_IDS, isDone, levelsDone, unlocked, bossUnlocked, totalXP, levelOf, starsFor, gameTotal, videoSeconds, suggestTrack } from '../js/rules.js';
+import { MODULE_IDS, isDone, levelsDone, unlocked, bossUnlocked, totalXP, levelOf, starsFor, gameTotal, videoSeconds, suggestTrack } from '../public/js/rules.js';
 import { ROLES, can } from './permissions.js';
 
 const DAY = 864e5;
+const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 const PLAY_RATE = 1.5; // fastest playback speed the player offers
 const DEFAULTS = { passMark: 8, tracks: {}, videos: {}, orgName: 'TAI & YOWI' };
 class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
@@ -16,7 +17,7 @@ export function createApp(deps) {
   const { store, content, now = () => new Date(), randomToken, sha256, hashPassword, verifyPassword, env = {}, sendMail = async () => false, rand = Math.random } = deps;
   const { course, game, bank, tracks } = content;
   const iso = (ms = 0) => new Date(now().getTime() + ms).toISOString();
-  const day = (ms = 0) => new Intl.DateTimeFormat('en-CA', { timeZone: env.APP_TIMEZONE || 'Asia/Taipei' }).format(new Date(now().getTime() + ms));
+  const day = (ms = 0) => deps.localDay ? deps.localDay(new Date(now().getTime() + ms)) : new Intl.DateTimeFormat('en-CA', { timeZone: env.APP_TIMEZONE || 'Asia/Taipei' }).format(new Date(now().getTime() + ms));
   const list = (v) => (v || '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const log = (actor, action, target = '', detail = {}) => store.insert('events', { id: randomToken(12), at: iso(), actor, action, target, detail });
@@ -122,7 +123,7 @@ export function createApp(deps) {
     return users.filter(inScope).map((u) => {
       const s = buildState(P[u.id] || [], A[u.id] || []), done = complete(s), n = levelsDone(s.progress), xp = totalXP(s.progress, s.boss);
       const suggested = u.track === 'shifter' || u.track === 'leader' ? null : suggestTrack(u.hired_on, now());
-      const sign = (G[u.id] || []).at(-1);
+      const sign = (G[u.id] || []).slice(-1)[0];
       return { ...publicUser(u), trackName: trackCfg(set, u.track).name, levels: n, levelIds: MODULE_IDS.filter((id) => isDone(s.progress, id)), xp, rank: levelOf(game.levels, xp).lv.name, boss: s.boss ? { best: s.boss.best, attempts: s.boss.attempts, passed: s.boss.passed, certNo: s.boss.certNo, passedAt: s.boss.passedAt } : null, focus: s.me.focus || null, missions: ['x1', 'x2', 'x3'].filter((x) => s.progress[x]?.play), progress: done ? 'complete' : n || s.progress.m1 ? 'learning' : 'not started', overdue: !done && !!u.due_on && u.due_on < day(), suggested: suggested && suggested !== u.track ? suggested : null, signoff: sign ? { at: sign.at, by: sign.by_name, items: sign.items, note: sign.note } : null };
     });
   }
@@ -318,7 +319,7 @@ export function createApp(deps) {
       for (const [id, v] of Object.entries(b.videos || {})) {
         if (!MODULE_IDS.includes(id)) fail(400, 'Unknown level.');
         if (!v) { delete next.videos[id]; continue; }
-        const good = (x) => { try { return new URL(x).protocol === 'https:'; } catch { return false; } };
+        const good = (x) => typeof x === 'string' && x.length < 500 && /^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(\/[^\s"'<>]*)?$/i.test(x);
         if (!good(v.url) || (v.captions && !good(v.captions)) || !(v.seconds >= 10 && v.seconds <= 1800)) fail(400, 'A video needs an https link and its length in seconds.');
         next.videos[id] = { url: v.url, captions: v.captions || '', seconds: Number(v.seconds) };
       }
@@ -336,18 +337,19 @@ export function createApp(deps) {
     'POST export': async ({ user, body }) => { if (!can(user, 'people.all')) need(user, 'people.team'); await log(user.email, 'records.exported', str(body.what, 40)); return { ok: true }; },
   };
 
-  return async function handle({ method, route, query = {}, body = {}, token = null }) {
+  async function handle({ method, route, query = {}, body = {}, token = null }) {
     try {
       const key = `${method} ${route}`;
       if (!body || typeof body !== 'object' || Array.isArray(body)) body = {};
-      if (Object.hasOwn(open, key)) { const { session, ...data } = await open[key]({ query, body, token }); return { status: 200, data, session }; }
+      if (has(open, key)) { const { session, ...data } = await open[key]({ query, body, token }); return { status: 200, data, session }; }
       const user = await auth(token);
       if (!user) return { status: 401, data: { error: 'Please sign in.' } };
-      if (!Object.hasOwn(priv, key)) return { status: 404, data: { error: 'Not found.' } };
+      if (!has(priv, key)) return { status: 404, data: { error: 'Not found.' } };
       return { status: 200, data: await priv[key]({ user, query, body, token }) };
     } catch (e) {
       if (e instanceof Fail) return { status: e.status, data: { error: e.message } };
       deps.onError?.(e); return { status: 500, data: { error: 'Something went wrong. Please try again.' } };
     }
-  };
+  }
+  return handle;
 }

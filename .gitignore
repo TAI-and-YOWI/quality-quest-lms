@@ -1,0 +1,10 @@
+node_modules/
+.data*/
+demo-dist/
+.env
+.env.local
+.vercel/
+test-results/
+# private course content: only the encrypted copy is committed
+content/private/
+*.key

@@ -1,1 +1,1459 @@
-{"courseName":"Quality Quest","tagline":"ISO 9001:2026 Quality Awareness — learn it, play it, live it","guide":{"name":"Quinn","desc":"Quinn is the course guide: a friendly, original cartoon checkmark character with big eyes and a hard hat. Quinn narrates every video, appears in game feedback, and celebrates level-ups."},"trailer":{"title":"Welcome to Quality Quest","duration":"1:45","scenes":[{"t":"0:00","e":"👋","v":"Quinn pops up on a bright workplace background and waves.","n":"Hi, I'm Quinn! Welcome to Quality Quest. You don't need to know anything about quality yet. We'll learn together, one small step at a time.","os":"Welcome to Quality Quest!","p":"🌞🏢"},{"t":"0:15","e":"🗺️","v":"A colourful map with three worlds and nine glowing levels.","n":"Your quest has three worlds and nine levels. In each level you'll watch a short video, read a little, hear it explained super simply, and then play a game.","os":"3 worlds · 9 levels · 1 boss level","p":"🗺️⭐🏝️"},{"t":"0:30","e":"🧭","v":"Quinn holds a compass; seven quick question cards flip over.","n":"First, try a two-minute warm-up check. It isn't a test. It shows which levels to focus on.","os":"2-minute warm-up → your focus levels","p":"🃏❓🧭"},{"t":"0:45","e":"⭐","v":"Stars, XP points and badges fly into a backpack.","n":"Every activity earns you XP points. Games earn stars. Finish a level to win a badge and unlock the next one.","os":"Earn XP · Win stars · Collect badges","p":"🎖️✨🎒"},{"t":"1:05","e":"🏆","v":"A friendly 'boss' gate with a trophy behind it.","n":"At the end, beat the Boss Level to become a Quality Hero and get your completion record.","os":"Beat the Boss Level → Quality Hero","p":"🏰🔑"},{"t":"1:20","e":"🚀","v":"Quinn points to the first level on the map.","n":"Ready? Let's start with a big question: what is quality?","os":"Start Level 1","p":"1️⃣🗺️"}]},"phases":[{"k":"Watch","e":"🎬","d":"A 2–3 minute animated video with captions","xp":20},{"k":"Read","e":"📖","d":"Short reading with pictures and examples","xp":20},{"k":"Explain like I'm 7","e":"🧸","d":"One story that makes the idea super simple","xp":10},{"k":"Play","e":"🎮","d":"A mini-game to practise what you learned","xp":90},{"k":"Prove","e":"✅","d":"One quick question and your learning outcomes","xp":20}],"worlds":[{"name":"World 1: Quality Basics","color":"accent1","modules":["m1","m2","m3"]},{"name":"World 2: How Quality Works","color":"accent5","modules":["m4","m5","m6"]},{"name":"World 3: Doing It Right","color":"accent3","modules":["m7","m8","m9"]}],"levels":[{"name":"Quality Rookie","xp":0},{"name":"Quality Explorer","xp":250},{"name":"Quality Builder","xp":600},{"name":"Quality Champion","xp":950},{"name":"Quality Hero","xp":1300}],"modules":{"m1":{"badge":{"name":"Quality Detective","e":"🔍"},"eli7":{"e":"🍪","text":"Quality is like your favourite cookie recipe. If you follow the recipe every time, the cookies taste yummy every time. A quality management system is the recipe book for a whole company, so everyone makes things the right way, every time."},"video":{"title":"What Is Quality?","duration":"2:15","scenes":[{"t":"0:00","e":"👋","v":"Quinn waves inside a sunny café.","n":"Hi! I'm Quinn, your quality guide. Today we'll answer one big question: what is quality?","os":"What is quality?","p":"☕🌞"},{"t":"0:15","e":"🍋","v":"Two lemonade cups: one cold and fresh, one warm with a fly in it.","n":"Imagine you buy lemonade. One cup is cold and sweet. The other is warm and has a fly in it. Which one would you buy again? Easy! Quality means giving people what they need, done the right way, every time.","os":"Quality = what people need, done right, every time","p":"🥶🪰💸"},{"t":"0:40","e":"🤝","v":"Two customer icons: a shopper outside, and a teammate at the next desk.","n":"The people who get our work are our customers. Some are outside, like the people who buy from us. Some are inside, like the teammate who gets our work next.","os":"Outside customer · Inside customer","p":"🛍️🧑‍💻"},{"t":"1:05","e":"📒","v":"A recipe card, a checklist and a smiling trained barista.","n":"How does the café make great lemonade every single time? It has a recipe, it checks the ingredients, and it trains its people. Put all those good habits together and you get a quality management system, or QMS.","os":"QMS = our team's recipe book for doing things right","p":"📋🧑‍🍳✅"},{"t":"1:35","e":"😊","v":"Four icons pop in: happy customer, rule book, fewer mistakes, less waste.","n":"A QMS helps us keep customers happy, follow the rules, make fewer mistakes and waste less time and money.","os":"Happy customers · Follow rules · Fewer mistakes · Less waste","p":"📉🧾♻️"},{"t":"2:00","e":"🎮","v":"Quinn holds a magnifying glass.","n":"Now read a little more, then become a Quality Detective in our first game!","os":"Next: Read → Play","p":"🔍🎯"}],"stop":{"after":2,"q":"Who is a customer of your work?","options":["Only the person who pays","Anyone who receives your work, inside or outside","Only the boss"],"a":1,"why":"The next teammate who uses your work is a customer too."}},"game":{"type":"thisorthat","name":"Quality Detective","e":"🔍","how":"Two situations appear. Tap the one that shows quality. 5 rounds.","rounds":[{"a":"The pizza arrives hot and on time","b":"The pizza arrives cold and one hour late","ok":"a","why":"The customer gets what they need, when they need it."},{"a":"A worker follows the checklist before shipping","b":"A worker skips the checklist to go faster","ok":"a","why":"Checks catch problems before the customer does."},{"a":"A form with old, crossed-out instructions","b":"A form with the newest approved instructions","ok":"b","why":"Always use the current, approved version."},{"a":"The team ignores a customer complaint","b":"The team listens to the complaint and fixes the cause","ok":"b","why":"Complaints help us improve."},{"a":"Every bottle is filled to the same line","b":"Bottles are filled to different levels","ok":"a","why":"Quality means the same good result every time."}]}},"m2":{"badge":{"name":"Standard Explorer","e":"🧭"},"eli7":{"e":"🎲","text":"A standard is like the rules of a board game. Everybody plays by the same rules, so the game is fair everywhere in the world. ISO means 'equal' in Greek, because the rules are the same for everyone. ISO 9001 is the rule book for doing quality work, and it has had six birthdays. The 2026 one is number six!"},"video":{"title":"Meet ISO 9001:2026","duration":"2:45","scenes":[{"t":"0:00","e":"🌍","v":"Quinn stands next to a spinning globe.","n":"All around the world, people agree on the best ways to do things. These agreements are called standards.","os":"Standard = an agreed best way","p":"🗺️🤝"},{"t":"0:15","e":"💡","v":"A light bulb clicks neatly into a lamp.","n":"Standards are why a light bulb fits your lamp. ISO is a worldwide group that writes standards, together with experts from many countries.","os":"ISO = International Organization for Standardization","p":"🔌🛋️"},{"t":"0:35","e":"🟰","v":"The letters I-S-O float over an equals sign; the Greek word 'isos' appears.","n":"Here's a fun fact. ISO isn't short for anything. It comes from the Greek word isos, which means equal. So the name is the same in every language.","os":"ISO comes from Greek 'isos' = equal","p":"🇬🇷✨"},{"t":"0:55","e":"📘","v":"A book labelled 'ISO 9001' opens, with a certificate floating out.","n":"ISO 9001 is the standard for quality. It lists what a company must do to have a good QMS. Companies can be checked and get a certificate to prove it.","os":"ISO 9001 = the quality rule book","p":"📜🏅"},{"t":"1:15","e":"🎂","v":"Six birthday candles light up one by one: 1987, 1994, 2000, 2008, 2015, 2026.","n":"Let's count the birthdays. 1987, 1994, 2000, 2008, 2015 and now 2026. Six candles, so ISO 9001:2026 is the sixth edition.","os":"6 editions → 2026 is the 6th","p":"🕯️🎈🎉"},{"t":"1:40","e":"✨","v":"Five sparkling cards appear one by one.","n":"What's new? Quality culture and doing the right thing. Risks and opportunities handled separately. Better planning for changes. Key words explained inside the standard. And thinking about whether climate change matters to us.","os":"Culture & ethics · Risks vs opportunities · Change planning · Key terms · Climate","p":"💛⚖️🔧"},{"t":"2:10","e":"🚪","v":"Seven doors numbered 4 to 10 open in a row.","n":"The rules live in seven main chapters, numbered 4 to 10: our world, leadership, planning, support, doing the work, checking, and improving.","os":"Clauses 4–10 = the requirements","p":"4️⃣➡️🔟"},{"t":"2:35","e":"⏱️","v":"Quinn holds a stopwatch.","n":"Ready for a speed round? Let's play Myth or Fact!","os":"Next: Read → Play","p":"🙅👍"}],"stop":{"after":4,"q":"How many editions of ISO 9001 have there been, counting 2026?","options":["Three","Six","Ten"],"a":1,"why":"1987, 1994, 2000, 2008, 2015 and 2026. That makes six."}},"game":{"type":"mythfact","name":"Myth or Fact Speed Round","e":"⏱️","seconds":75,"how":"Beat the 75-second clock! Decide if each statement is a Myth or a Fact. 10 statements.","items":[{"s":"ISO stands for 'Institute of Standard Operations'.","fact":false,"why":"ISO is the International Organization for Standardization; the name comes from Greek 'isos', equal."},{"s":"ISO 9001 is only for big factories.","fact":false,"why":"Any organization, of any size or type, can use it."},{"s":"ISO 9001:2026 is the sixth edition.","fact":true,"why":"It was published in September 2026."},{"s":"ISO 9001:2026 is the tenth edition.","fact":false,"why":"1987, 1994, 2000, 2008, 2015, 2026: it is the sixth."},{"s":"Quality is only the quality department's job.","fact":false,"why":"Quality is everyone's job."},{"s":"The 2026 edition adds quality culture and ethical behaviour.","fact":true,"why":"It is now part of leadership and awareness."},{"s":"Companies can be certified to ISO 9001.","fact":true,"why":"An independent certification body checks them."},{"s":"The requirements are in clauses 4 to 10.","fact":true,"why":"Clauses 1–3 set the scene."},{"s":"Once certified, a company never needs to improve.","fact":false,"why":"Continual improvement is a requirement."},{"s":"ISO 9001 tells you exactly how to make your product.","fact":false,"why":"It says what a QMS needs; each company decides how."}]}},"m3":{"badge":{"name":"Principle Pro","e":"🌟"},"eli7":{"e":"⚽","text":"Think of a football team. They listen to their fans (customer focus). They have a coach (leadership). Everyone plays (engagement of people). They pass the ball in order (process approach). They practise to get better (improvement). They watch the score (evidence). And they are friendly with helpers like the people who make the ball (relationship management)."},"video":{"title":"The Seven Golden Rules","duration":"3:00","scenes":[{"t":"0:00","e":"🏅","v":"Quinn opens a treasure chest with seven glowing stars.","n":"Great quality companies follow seven golden rules. They're called the quality management principles. Let's meet them with a lemonade stand!","os":"7 quality management principles","p":"⭐⭐⭐"},{"t":"0:20","e":"🍋","v":"A kid at a lemonade stand asks a customer what they like; a parent points the way.","n":"Rule 1, customer focus: ask what people want and give it to them. Rule 2, leadership: a good leader shows everyone where we're going.","os":"1 Customer focus · 2 Leadership","p":"🧒👂🧭"},{"t":"0:50","e":"🚂","v":"Friends each do a job; a toy train with connected cars.","n":"Rule 3, engagement of people: everyone helps and shares ideas. Rule 4, process approach: our steps connect like train cars, so each step must be done well.","os":"3 Engagement of people · 4 Process approach","p":"🧩🚃🚃"},{"t":"1:20","e":"🌡️","v":"A staircase going up; a thermometer instead of a guess bubble.","n":"Rule 5, improvement: get a little better every day. Rule 6, evidence-based decision-making: use facts and numbers, not guesses.","os":"5 Improvement · 6 Evidence-based decisions","p":"🪜📊"},{"t":"1:50","e":"🤝","v":"The lemonade kid shakes hands with a lemon farmer.","n":"Rule 7, relationship management: be good partners with the people who help us, like the farmer who sells the lemons.","os":"7 Relationship management","p":"🧑‍🌾🍋"},{"t":"2:15","e":"🃏","v":"All seven stars line up; Quinn shuffles cards.","n":"Seven rules, one goal: happy customers. Now let's match each rule to what it looks like at work!","os":"Next: Read → Play","p":"⭐🃏😊"},{"t":"2:40","e":"🔤","v":"The letters C-L-E-P-I-E-R pop up, each next to its star.","n":"Here's a trick to remember all seven: C, L, E, P, I, E, R. Customer, Leadership, Engagement, Process, Improvement, Evidence, Relationships.","os":"C-L-E-P-I-E-R","p":"🧠✨"}],"stop":{"after":3,"q":"“Use facts and numbers, not guesses.” Which rule is that?","options":["Evidence-based decision-making","Leadership","Customer focus"],"a":0,"why":"Evidence means facts and data."}},"game":{"type":"match","name":"Principle Match-Up","e":"🃏","how":"Tap a principle, then tap the action that matches it. Match all 7 pairs.","pairs":[["Customer focus","Asking customers what they need"],["Leadership","The manager explains our quality goals"],["Engagement of people","Sharing an idea in the team meeting"],["Process approach","Knowing who gets your work next"],["Improvement","Finding a simpler way to do a task"],["Evidence-based decision-making","Checking defect numbers before deciding"],["Relationship management","Working with a supplier to fix late parts"]]}},"m4":{"badge":{"name":"Process Builder","e":"🧩"},"eli7":{"e":"🥪","text":"A process is like making a sandwich. You need bread and filling (inputs). You put them together (activity). You get a sandwich (output) for someone hungry (customer). PDCA is four words: Plan what to make, Do it, Check if it tastes good, and Act to make it even better next time. Plan, Do, Check, Act. Then start again!"},"video":{"title":"Every Job Is a Process","duration":"3:00","scenes":[{"t":"0:00","e":"🔄","v":"Quinn at the lemonade stand, with arrows flowing left to right.","n":"Every job, big or small, is a process. A process takes something in, does something with it, and gives something out.","os":"Process = in → do → out","p":"➡️⚙️➡️"},{"t":"0:20","e":"🍋","v":"Lemons, sugar and water labelled 'inputs'; squeezing and mixing labelled 'activities'.","n":"At the lemonade stand, lemons, sugar and water are the inputs. Squeezing, mixing and pouring are the activities.","os":"Inputs · Activities","p":"🧊🍬💧"},{"t":"0:45","e":"🥤","v":"A cup of lemonade handed to a smiling neighbour; a shop icon on the far left.","n":"The cup of lemonade is the output, and the neighbour who buys it is the customer. The shop that sold us the lemons is a source of inputs.","os":"Outputs · Customers · Sources","p":"🏪➡️😊"},{"t":"1:10","e":"👅","v":"A taste-test checkpoint flag in the middle of the process.","n":"Along the way we check: does it taste right? Checkpoints catch problems before the customer does.","os":"Checkpoints catch problems early","p":"🚩✅"},{"t":"1:30","e":"⭕","v":"A big circle with four segments: Plan, Do, Check, Act; Quinn in the middle.","n":"Now meet PDCA. P is Plan: decide the recipe and the goal. D is Do: make and sell. C is Check: count cups and ask customers. A is Act: change what didn't work, maybe less sugar next time!","os":"P = Plan · D = Do · C = Check · A = Act","p":"📝🔨🔎🔧"},{"t":"2:00","e":"🚫","v":"Four wrong words (Process, Data, Control, Audit) bounce off the circle; the right four stay.","n":"Careful! Some people think PDCA means Process, Data, Control, Audit. It doesn't. Say it with me: Plan, Do, Check, Act. Then around again!","os":"NOT Process-Data-Control-Audit","p":"❌❌✅"},{"t":"2:20","e":"📘","v":"The circle maps onto chapter numbers; leadership sits in the centre.","n":"ISO 9001 works the same way. Planning is chapter 6, doing is 7 and 8, checking is 9, improving is 10, and leadership sits in the middle.","os":"Plan 6 · Do 7–8 · Check 9 · Act 10 · Leadership 5","p":"6️⃣7️⃣8️⃣9️⃣"},{"t":"2:45","e":"🧩","v":"Quinn spins the PDCA wheel like a game spinner.","n":"Let's play: put each lemonade-stand job into the right part of the cycle!","os":"Next: Read → Play","p":"🎡🍋"}],"stop":{"after":4,"q":"You count the cups you sold. Which PDCA step is that?","options":["Plan","Do","Check"],"a":2,"why":"Counting and comparing results is Check."}},"game":{"type":"sort","name":"PDCA Lemonade Cycle","e":"🍋","how":"Put each lemonade-stand job into the right step of the cycle: Plan, Do, Check or Act. 8 cards.","bins":["Plan","Do","Check","Act"],"items":[["Decide to sell 50 cups on Saturday","Plan"],["Write the recipe and buy lemons","Plan"],["Squeeze, mix and pour the lemonade","Do"],["Sell cups to the neighbours","Do"],["Count how many cups were sold","Check"],["Ask customers if it was too sweet","Check"],["Use less sugar next week","Act"],["Write the better recipe on the card","Act"]]}},"m5":{"badge":{"name":"Future Thinker","e":"🔭"},"eli7":{"e":"☂️","text":"Before a picnic, you look at the sky. Dark clouds? That's a risk: it hasn't rained yet, so you pack an umbrella. A new playground nearby? That's an opportunity, so you go and play! If your sandwich already got squashed, that's not a risk any more, it already happened. Grown-up companies also ask: could the weather getting hotter or wetter change how we work? That's thinking about climate change."},"video":{"title":"Think Ahead: Risk and Climate","duration":"2:50","scenes":[{"t":"0:00","e":"🧺","v":"Quinn packing a picnic basket, looking up at the sky.","n":"Good planners think ahead. Let's go on a picnic to see how.","os":"Think ahead!","p":"🥕🌤️"},{"t":"0:15","e":"🌧️","v":"Dark clouds; Quinn grabs an umbrella.","n":"Dark clouds mean it might rain. That's a risk: something uncertain that could stop our plan. It hasn't happened yet, so we pack an umbrella.","os":"Risk = could happen, not yet happened","p":"☂️⛈️"},{"t":"0:35","e":"🛝","v":"Sun comes out; a new playground appears.","n":"Oh look, a new playground! That's an opportunity: something that could make things better. Let's use it!","os":"Opportunity = a chance to do better","p":"🌞🎉"},{"t":"0:55","e":"🥪","v":"A squashed sandwich in the basket.","n":"Uh-oh, the sandwich got squashed. That already happened, so it isn't a risk any more. When a requirement isn't met, we call it a nonconformity.","os":"Already happened = nonconformity","p":"😬💥"},{"t":"1:15","e":"🏭","v":"Split screen at work: a machine with a warning sign; a shiny new tool.","n":"At work, a machine that might break is a risk, so we plan maintenance. A new tool that saves time is an opportunity, so we try it.","os":"Plan for risks · Grab opportunities","p":"🔧✨"},{"t":"1:40","e":"🌎","v":"A globe with a thermometer, a flooded road and a delivery truck waiting.","n":"ISO 9001:2026 asks one special question about our world: is climate change a relevant issue for us? Floods, heat or storms could stop our work or our suppliers, and customers may ask about it too.","os":"Clause 4.1: Is climate change relevant to us?","p":"🌡️🌊🚚"},{"t":"2:10","e":"📝","v":"A checklist titled 'Before we change anything'.","n":"And when we change something, we plan it first. Why are we changing? Who's responsible? Who needs to know? How will we check it worked?","os":"Plan every change first","p":"📋🤔"},{"t":"2:35","e":"🎮","v":"Quinn holds three baskets labelled Risk, Opportunity and Already happened.","n":"Let's sort some cards into three baskets!","os":"Next: Read → Play","p":"🧺🧺🧺"}],"stop":{"after":3,"q":"The sandwich is already squashed. Is that a risk?","options":["Yes, a big one","No, it already happened"],"a":1,"why":"A risk has not happened yet. This is a nonconformity."}},"game":{"type":"sort","name":"Risk, Opportunity or Already Happened?","e":"⚖️","how":"Is it a risk (could go wrong), an opportunity (could make things better) or already happened (a nonconformity)? Sort all 10 cards.","bins":["Risk","Opportunity","Already happened"],"items":[["Only one person knows how to run the machine","Risk"],["A new app could cut paperwork in half","Opportunity"],["Heavier rains could flood the road to our warehouse","Risk"],["A customer asks for a new product we could make","Opportunity"],["Yesterday's batch was shipped with the wrong label","Already happened"],["A supplier offers faster delivery at the same price","Opportunity"],["Heat waves could stop our key supplier's factory","Risk"],["A customer complained that the order arrived late","Already happened"],["Our key supplier might close down","Risk"],["Moving tools closer could save walking time","Opportunity"]]}},"m6":{"badge":{"name":"Culture Champion","e":"💛"},"eli7":{"e":"✋","text":"Count on one hand. 1: our promise to do good work. 2: my job in it. 3: what goes wrong if I skip steps. 4: our team's goals. 5: always be honest and do it right, even when nobody is looking."},"video":{"title":"You Are Part of Quality","duration":"2:50","scenes":[{"t":"0:00","e":"🙋","v":"Quinn points at the viewer.","n":"Here's a secret: quality isn't just a department. It's you! ISO 9001 says everyone should know five things.","os":"Quality is everyone's job","p":"🏢❤️"},{"t":"0:15","e":"✋","v":"A big hand; each finger lights up as it is named.","n":"One: our quality policy, our promise. Two: how your work helps. Three: what happens if we don't follow the rules. Four: our quality goals.","os":"1 Policy · 2 Your part · 3 Consequences · 4 Goals","p":"☝️🎯"},{"t":"0:45","e":"💛","v":"The thumb lights up gold with a 'NEW' sticker.","n":"And five, new in 2026: quality culture and ethical behaviour. That means doing the right thing, even when no one is watching.","os":"5 Quality culture & ethics — NEW","p":"🌟🆕"},{"t":"1:05","e":"🔗","v":"A chain of hands passing a box to a happy customer; one hand drops it and the customer frowns.","n":"Fingers two and three are the ones people forget. Your work is a link in the chain to the customer. And if you skip a step, the whole chain feels it: rework, complaints, even safety problems.","os":"Don't forget: 2 your part · 3 the consequences","p":"🤝📦😊"},{"t":"1:30","e":"📦","v":"A worker spots a scratched part, sets it aside and tells the supervisor.","n":"Meet Sam. Sam finds a scratched part just before home time. Sam doesn't hide it. Sam sets it aside and tells the supervisor. That's quality culture!","os":"Spot it · Stop it · Say it","p":"🔎🛑🗣️"},{"t":"2:00","e":"📋","v":"An honest record being written; a speech bubble with an idea.","n":"We write honest records, we speak up about problems, and we share ideas. Nobody gets in trouble for reporting a problem.","os":"Be honest · Speak up · Share ideas","p":"💡🗣️"},{"t":"2:25","e":"🛤️","v":"A path splitting into two roads.","n":"Now it's your turn to choose. Let's play Culture Choices!","os":"Next: Read → Play","p":"🤔➡️"}],"stop":{"after":3,"q":"You skip a step at work. Who can feel it?","options":["Nobody","Only you","The whole chain, up to the customer"],"a":2,"why":"Your work is a link in the chain."}},"game":{"type":"scenario","name":"Culture Choices","e":"🛤️","how":"Read each situation and choose what you would do. 5 situations.","steps":[{"s":"You notice the label on a box is wrong. It's almost home time.","c":[["Ship it. Nobody will notice.",0,"A wrong label can reach a customer and cause real harm."],["Stop, set the box aside and tell your supervisor.",2,"Spot it, stop it, say it. That's quality culture!"],["Fix the label quietly and tell no one.",1,"Fixing is good, but reporting helps find why it happened."]]},{"s":"You forgot to fill in a check sheet yesterday. Your supervisor asks for it.","c":[["Fill it in now with yesterday's date.",0,"That would be a false record. Records must be honest."],["Tell the truth and ask how to correct it properly.",2,"Honesty first. Your supervisor can help fix it the right way."],["Say the sheet was lost.",0,"Hiding the problem stops us from fixing it."]]},{"s":"A teammate says: \"Awareness just means knowing the quality policy and our objectives.\"","c":[["Agree. That's everything.",0,"Clause 7.3 has five items, not two."],["Add: we also need to know how our work contributes, the consequences of not conforming, and quality culture and ethics.",2,"Exactly. All five items, every person."],["Say awareness is only for supervisors.",0,"Awareness is required for every person doing work under the organization's control."]]},{"s":"A new teammate asks why we follow the checklist.","c":[["\"Just because. Those are the rules.\"",1,"True, but explaining why helps people care."],["Explain how the checklist keeps customers safe and happy.",2,"Great! Sharing knowledge builds quality culture."],["\"Don't worry, it's optional.\"",0,"Checklists are part of our requirements."]]},{"s":"You have an idea to make your job faster and safer.","c":[["Keep it to yourself.",0,"Your idea could help everyone!"],["Share it with your team or the suggestion system.",2,"Yes! Ideas go through the proper change process."],["Change the process on your own today.",1,"Great idea, but changes need to be planned and approved first."]]}]}},"m7":{"badge":{"name":"Problem Patroller","e":"🚨"},"eli7":{"e":"🎂","text":"Instructions are like a recipe: they tell you how. A record is like a photo of your finished cake: it shows what you did. If the cake burns, you don't hide it. You tell a grown-up, find out why (the oven was too hot!), and fix it so it doesn't happen again."},"video":{"title":"Write It Down, Fix It Right","duration":"2:50","scenes":[{"t":"0:00","e":"📄","v":"Quinn holds a recipe card in one hand and a photo of a cake in the other.","n":"In quality we keep two kinds of information. Instructions tell us how to do the work, like a recipe. Records prove what we did, like a photo of the cake.","os":"Instructions = how · Records = proof","p":"📸🎂"},{"t":"0:25","e":"✍️","v":"Hands filling in a form neatly; an old version crossed out and binned.","n":"Good habits: use the newest version, write things down when you do them, write clearly, and never hide or erase mistakes.","os":"Newest version · Write it now · Write clearly","p":"🗂️🖊️"},{"t":"0:55","e":"🔥","v":"A burnt cake comes out of the oven.","n":"Uh-oh, the cake burned. When something doesn't meet the requirement, we call it a nonconformity. Don't panic! There are six steps.","os":"Nonconformity = not meeting a requirement","p":"🎂💨"},{"t":"1:15","e":"🚦","v":"Six stepping stones light up one at a time.","n":"Step 1, spot it and stop. Step 2, report it. Step 3, contain and correct it. Step 4, find the root cause. Step 5, take corrective action. Step 6, check that it worked.","os":"Spot · Report · Contain · Root cause · Fix · Verify","p":"🪨🪨🪨"},{"t":"1:50","e":"❓","v":"A curious kid asks 'Why?' five times; a trail leads to the oven dial.","n":"To find the root cause, ask 'why' five times. Why did it burn? The oven was too hot. Why? The dial was wrong. Why? Nobody checked it. Now we can fix the real cause.","os":"Ask WHY five times","p":"🌡️🔎"},{"t":"2:30","e":"🚨","v":"Quinn puts on a patrol cap.","n":"Your job is steps 1 and 2, every time. Let's join the Problem Patrol!","os":"Next: Read → Play","p":"👮🔦"}],"stop":{"after":2,"q":"The cake burned. What should you do first?","options":["Hide it","Stop and tell someone","Bake another one quietly"],"a":1,"why":"Spot it, stop, and report it."}},"game":{"type":"sequence","name":"Problem Patrol","e":"🚨","how":"Tap the six steps in the right order, from first to last.","steps":["Spot the problem and stop","Report it","Contain and correct","Find the root cause","Take corrective action","Check that it worked"]}},"m8":{"badge":{"name":"Waste Hunter","e":"🎯"},"eli7":{"e":"🧹","text":"Kaizen means 'change for the better'. It's like tidying your room a little bit every day instead of one huge messy clean-up. Waste is anything that makes work slower or harder without making it better, like walking back and forth because your toys are in the wrong place."},"video":{"title":"Get a Little Better Every Day","duration":"2:45","scenes":[{"t":"0:00","e":"🪜","v":"Quinn climbs small steps up a staircase.","n":"Getting better doesn't need giant leaps. Small steps every day add up. That's called kaizen: change for the better.","os":"Kaizen = small steps, every day","p":"🌱📈"},{"t":"0:25","e":"🧸","v":"A messy toy room: toys everywhere, a kid walking back and forth.","n":"Waste is anything that takes time or money but doesn't make things better for the customer. Lean thinking helps us spot eight kinds of waste.","os":"Waste adds cost, not value","p":"🚶💤"},{"t":"0:50","e":"🔤","v":"The word DOWNTIME appears letter by letter, each with a tiny cartoon.","n":"Remember them with DOWNTIME: Defects, Overproduction, Waiting, Non-used talent, Transportation, Inventory, Motion, and Extra processing.","os":"D-O-W-N-T-I-M-E","p":"🗑️⏳📦"},{"t":"1:30","e":"✨","v":"The toy room gets sorted into labelled boxes.","n":"5S keeps our workplace neat: Sort, Set in order, Shine, Standardize and Sustain. A place for everything, and everything in its place.","os":"5S: Sort · Set · Shine · Standardize · Sustain","p":"📦🏷️🧹"},{"t":"1:55","e":"🔬","v":"A detective board with five steps for a big problem.","n":"For bigger problems, Six Sigma teams use DMAIC: Define, Measure, Analyze, Improve and Control.","os":"DMAIC for big problems","p":"📊🕵️"},{"t":"2:20","e":"🎯","v":"Quinn with binoculars.","n":"Now grab your binoculars. Let's go on a Waste Hunt!","os":"Next: Read → Play","p":"🔭🌿"}],"stop":{"after":2,"q":"Your team waits two hours for a signature. Which waste is it?","options":["Waiting","Defects","Motion"],"a":0,"why":"Waiting is the W in DOWNTIME."}},"game":{"type":"pick","name":"Waste Hunt","e":"🎯","how":"Read each scene and pick which of the 8 wastes you spot. 8 scenes.","options":["Defects","Overproduction","Waiting","Non-utilized talent","Transportation","Inventory","Motion","Extra-processing"],"items":[["Boxes of parts are stacked to the ceiling for months.","Inventory"],["An operator walks across the building to fetch a tool, many times a day.","Motion"],["A report is printed in colour and bound, but the customer only wanted an email.","Extra-processing"],["A pallet is moved to three different places before it is used.","Transportation"],["The team waits two hours for a signature before they can start.","Waiting"],["A batch must be fixed because a hole was drilled in the wrong place.","Defects"],["The line makes 500 units when the customer ordered 300.","Overproduction"],["An experienced worker is never asked for improvement ideas.","Non-utilized talent"]]}},"m9":{"badge":{"name":"Audit Ace","e":"🩺"},"eli7":{"e":"🩺","text":"An audit is like a check-up at the doctor. The doctor isn't trying to get you in trouble. They look, ask questions and check, so you stay healthy. Just answer honestly and show how you do things."},"video":{"title":"Audits Are Health Check-ups","duration":"2:30","scenes":[{"t":"0:00","e":"🩺","v":"Quinn in a doctor's coat with a stethoscope on a building.","n":"Even healthy people go for check-ups. Companies do too! A quality check-up is called an audit.","os":"Audit = a health check-up for our QMS","p":"🏢❤️‍🩹"},{"t":"0:20","e":"1️⃣","v":"Three doors labelled 1st, 2nd and 3rd party; the first opens to our own team.","n":"First-party audits are when we check ourselves. These are internal audits.","os":"1st party = we check ourselves","p":"🚪🧑‍🤝‍🧑"},{"t":"0:40","e":"2️⃣","v":"The second door opens to a customer with a clipboard.","n":"Second-party audits are when a customer checks us.","os":"2nd party = a customer checks us","p":"🚪🛒📋"},{"t":"0:55","e":"3️⃣","v":"The third door opens to an independent auditor holding a certificate.","n":"Third-party audits are done by an independent certification body. If we pass, we get our ISO 9001 certificate.","os":"3rd party = independent certification","p":"🚪📜"},{"t":"1:15","e":"🔎","v":"An auditor looks at a record, watches work, and chats with a worker.","n":"Auditors look for evidence: they read records, watch the work and ask questions. They check the system, not you as a person.","os":"Evidence: records · watching · asking","p":"📁👀🗣️"},{"t":"1:40","e":"💬","v":"A worker calmly shows a work instruction to the auditor.","n":"Top tips: be honest, show how you really do your job, show your records, and if you don't know, say so and offer to find out. Never guess or make things up.","os":"Be honest · Show, don't tell · Never guess","p":"🙂📄"},{"t":"2:10","e":"🎭","v":"Quinn hands the viewer an 'Auditor is here!' badge.","n":"Let's practise in the Audit Simulator. Then it's time for the Boss Level!","os":"Next: Read → Play → Boss Level","p":"🎬🏷️"}],"stop":{"after":3,"q":"Who gives the ISO 9001 certificate?","options":["Our own team","A customer","An independent certification body"],"a":2,"why":"That is a third-party audit."}},"game":{"type":"scenario","name":"Audit Simulator","e":"🎭","how":"An auditor visits your area. Choose the best answer to each question. 4 questions.","steps":[{"s":"Auditor: \"Can you show me how you check this product?\"","c":[["\"Ask my boss.\"",0,"The auditor wants to see how YOU do your job."],["Show the work instruction and do the check while explaining.",2,"Show, don't tell. Perfect!"],["\"We just know how to do it.\"",0,"Auditors look for evidence, like instructions and records."]]},{"s":"Auditor: \"What is our quality policy about?\"","c":[["Explain it in your own words and show where it's posted.",2,"You know our promise and what it means for you."],["Read it out word by word without explaining.",1,"Good that you found it, but say what it means for your job."],["\"No idea, that's not my job.\"",0,"Knowing the policy is part of everyone's job (clause 7.3)."]]},{"s":"Auditor: \"Where are the records for yesterday's checks?\"","c":[["\"Give me a minute, I'll fill them in now.\"",0,"Never create records after the fact. That's falsifying."],["Open the record system and show yesterday's completed checks.",2,"Records are proof. Well done!"],["\"We don't keep those.\"",0,"Retained records show the work was done."]]},{"s":"Auditor asks about something you really don't know.","c":[["Guess confidently.",0,"A wrong guess can mislead the audit."],["Make something up so you look good.",0,"Never make up information."],["\"I'm not sure. Let me find the person who knows.\"",2,"Honest and helpful. That's the right answer."]]}]}}},"boss":{"name":"Boss Level: The Quality Gate","e":"🏰","badge":{"name":"Quality Hero","e":"🏆"},"how":"Answer 10 questions, at least one from every level. Score 8 or more to open the Quality Gate and earn the Quality Hero badge. If you miss, replay the games you need and try again with new questions."}}
+{
+ "courseName": "Quality Quest",
+ "tagline": "ISO 9001:2026 Quality Awareness — learn it, play it, live it",
+ "guide": {
+  "name": "Quinn",
+  "desc": "Quinn is the course guide: a friendly, original cartoon checkmark character with big eyes and a hard hat. Quinn narrates every video, appears in game feedback, and celebrates level-ups."
+ },
+ "trailer": {
+  "title": "Welcome to Quality Quest",
+  "duration": "1:45",
+  "scenes": [
+   {
+    "t": "0:00",
+    "e": "👋",
+    "v": "Quinn pops up on a bright workplace background and waves.",
+    "n": "Hi, I'm Quinn! Welcome to Quality Quest. You don't need to know anything about quality yet. We'll learn together, one small step at a time.",
+    "os": "Welcome to Quality Quest!",
+    "p": "🌞🏢"
+   },
+   {
+    "t": "0:15",
+    "e": "🗺️",
+    "v": "A colourful map with three worlds and nine glowing levels.",
+    "n": "Your quest has three worlds and nine levels. In each level you'll watch a short video, read a little, hear it explained super simply, and then play a game.",
+    "os": "3 worlds · 9 levels · 1 boss level",
+    "p": "🗺️⭐🏝️"
+   },
+   {
+    "t": "0:30",
+    "e": "🧭",
+    "v": "Quinn holds a compass; seven quick question cards flip over.",
+    "n": "First, try a two-minute warm-up check. It isn't a test. It shows which levels to focus on, based on what our colleagues found hardest.",
+    "os": "2-minute warm-up → your focus levels",
+    "p": "🃏❓🧭"
+   },
+   {
+    "t": "0:45",
+    "e": "⭐",
+    "v": "Stars, XP points and badges fly into a backpack.",
+    "n": "Every activity earns you XP points. Games earn stars. Finish a level to win a badge and unlock the next one.",
+    "os": "Earn XP · Win stars · Collect badges",
+    "p": "🎖️✨🎒"
+   },
+   {
+    "t": "1:05",
+    "e": "🏆",
+    "v": "A friendly 'boss' gate with a trophy behind it.",
+    "n": "At the end, beat the Boss Level to become a Quality Hero and get your completion record.",
+    "os": "Beat the Boss Level → Quality Hero",
+    "p": "🏰🔑"
+   },
+   {
+    "t": "1:20",
+    "e": "🚀",
+    "v": "Quinn points to the first level on the map.",
+    "n": "Ready? Let's start with a big question: what is quality?",
+    "os": "Start Level 1",
+    "p": "1️⃣🗺️"
+   }
+  ]
+ },
+ "phases": [
+  {
+   "k": "Watch",
+   "e": "🎬",
+   "d": "A 2–3 minute animated video with captions",
+   "xp": 20
+  },
+  {
+   "k": "Read",
+   "e": "📖",
+   "d": "Short reading with pictures and examples",
+   "xp": 20
+  },
+  {
+   "k": "Explain like I'm 7",
+   "e": "🧸",
+   "d": "One story that makes the idea super simple",
+   "xp": 10
+  },
+  {
+   "k": "Play",
+   "e": "🎮",
+   "d": "A mini-game to practise what you learned",
+   "xp": 90
+  },
+  {
+   "k": "Prove",
+   "e": "✅",
+   "d": "One quick question and your learning outcomes",
+   "xp": 20
+  }
+ ],
+ "worlds": [
+  {
+   "name": "World 1: Quality Basics",
+   "color": "accent1",
+   "modules": [
+    "m1",
+    "m2",
+    "m3"
+   ]
+  },
+  {
+   "name": "World 2: How Quality Works",
+   "color": "accent5",
+   "modules": [
+    "m4",
+    "m5",
+    "m6"
+   ]
+  },
+  {
+   "name": "World 3: Doing It Right",
+   "color": "accent3",
+   "modules": [
+    "m7",
+    "m8",
+    "m9"
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "name": "Quality Rookie",
+   "xp": 0
+  },
+  {
+   "name": "Quality Explorer",
+   "xp": 250
+  },
+  {
+   "name": "Quality Builder",
+   "xp": 600
+  },
+  {
+   "name": "Quality Champion",
+   "xp": 950
+  },
+  {
+   "name": "Quality Hero",
+   "xp": 1300
+  }
+ ],
+ "modules": {
+  "m1": {
+   "badge": {
+    "name": "Quality Detective",
+    "e": "🔍"
+   },
+   "eli7": {
+    "e": "🍪",
+    "text": "Quality is like your favourite cookie recipe. If you follow the recipe every time, the cookies taste yummy every time. A quality management system is the recipe book for a whole company, so everyone makes things the right way, every time."
+   },
+   "video": {
+    "title": "What Is Quality?",
+    "duration": "2:15",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "👋",
+      "v": "Quinn waves inside a sunny café.",
+      "n": "Hi! I'm Quinn, your quality guide. Today we'll answer one big question: what is quality?",
+      "os": "What is quality?",
+      "p": "☕🌞"
+     },
+     {
+      "t": "0:15",
+      "e": "🍋",
+      "v": "Two lemonade cups: one cold and fresh, one warm with a fly in it.",
+      "n": "Imagine you buy lemonade. One cup is cold and sweet. The other is warm and has a fly in it. Which one would you buy again? Easy! Quality means giving people what they need, done the right way, every time.",
+      "os": "Quality = what people need, done right, every time",
+      "p": "🥶🪰💸"
+     },
+     {
+      "t": "0:40",
+      "e": "🤝",
+      "v": "Two customer icons: a shopper outside, and a teammate at the next desk.",
+      "n": "The people who get our work are our customers. Some are outside, like the people who buy from us. Some are inside, like the teammate who gets our work next.",
+      "os": "Outside customer · Inside customer",
+      "p": "🛍️🧑‍💻"
+     },
+     {
+      "t": "1:05",
+      "e": "📒",
+      "v": "A recipe card, a checklist and a smiling trained barista.",
+      "n": "How does the café make great lemonade every single time? It has a recipe, it checks the ingredients, and it trains its people. Put all those good habits together and you get a quality management system, or QMS.",
+      "os": "QMS = our team's recipe book for doing things right",
+      "p": "📋🧑‍🍳✅"
+     },
+     {
+      "t": "1:35",
+      "e": "😊",
+      "v": "Four icons pop in: happy customer, rule book, fewer mistakes, less waste.",
+      "n": "A QMS helps us keep customers happy, follow the rules, make fewer mistakes and waste less time and money.",
+      "os": "Happy customers · Follow rules · Fewer mistakes · Less waste",
+      "p": "📉🧾♻️"
+     },
+     {
+      "t": "2:00",
+      "e": "🎮",
+      "v": "Quinn holds a magnifying glass.",
+      "n": "Now read a little more, then become a Quality Detective in our first game!",
+      "os": "Next: Read → Play",
+      "p": "🔍🎯"
+     }
+    ],
+    "stop": {
+     "after": 2,
+     "q": "Who is a customer of your work?",
+     "options": [
+      "Only the person who pays",
+      "Anyone who receives your work, inside or outside",
+      "Only the boss"
+     ],
+     "a": 1,
+     "why": "The next teammate who uses your work is a customer too."
+    }
+   },
+   "game": {
+    "type": "thisorthat",
+    "name": "Quality Detective",
+    "e": "🔍",
+    "how": "Two situations appear. Tap the one that shows quality. 5 rounds.",
+    "rounds": [
+     {
+      "a": "The pizza arrives hot and on time",
+      "b": "The pizza arrives cold and one hour late",
+      "ok": "a",
+      "why": "The customer gets what they need, when they need it."
+     },
+     {
+      "a": "A worker follows the checklist before shipping",
+      "b": "A worker skips the checklist to go faster",
+      "ok": "a",
+      "why": "Checks catch problems before the customer does."
+     },
+     {
+      "a": "A form with old, crossed-out instructions",
+      "b": "A form with the newest approved instructions",
+      "ok": "b",
+      "why": "Always use the current, approved version."
+     },
+     {
+      "a": "The team ignores a customer complaint",
+      "b": "The team listens to the complaint and fixes the cause",
+      "ok": "b",
+      "why": "Complaints help us improve."
+     },
+     {
+      "a": "Every bottle is filled to the same line",
+      "b": "Bottles are filled to different levels",
+      "ok": "a",
+      "why": "Quality means the same good result every time."
+     }
+    ]
+   }
+  },
+  "m2": {
+   "badge": {
+    "name": "Standard Explorer",
+    "e": "🧭"
+   },
+   "eli7": {
+    "e": "🎲",
+    "text": "A standard is like the rules of a board game. Everybody plays by the same rules, so the game is fair everywhere in the world. ISO means 'equal' in Greek, because the rules are the same for everyone. ISO 9001 is the rule book for doing quality work, and it has had six birthdays. The 2026 one is number six!"
+   },
+   "video": {
+    "title": "Meet ISO 9001:2026",
+    "duration": "2:45",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "🌍",
+      "v": "Quinn stands next to a spinning globe.",
+      "n": "All around the world, people agree on the best ways to do things. These agreements are called standards.",
+      "os": "Standard = an agreed best way",
+      "p": "🗺️🤝"
+     },
+     {
+      "t": "0:15",
+      "e": "💡",
+      "v": "A light bulb clicks neatly into a lamp.",
+      "n": "Standards are why a light bulb fits your lamp. ISO is a worldwide group that writes standards, together with experts from many countries.",
+      "os": "ISO = International Organization for Standardization",
+      "p": "🔌🛋️"
+     },
+     {
+      "t": "0:35",
+      "e": "🟰",
+      "v": "The letters I-S-O float over an equals sign; the Greek word 'isos' appears.",
+      "n": "Here's a fun fact. ISO isn't short for anything. It comes from the Greek word isos, which means equal. So the name is the same in every language.",
+      "os": "ISO comes from Greek 'isos' = equal",
+      "p": "🇬🇷✨"
+     },
+     {
+      "t": "0:55",
+      "e": "📘",
+      "v": "A book labelled 'ISO 9001' opens, with a certificate floating out.",
+      "n": "ISO 9001 is the standard for quality. It lists what a company must do to have a good QMS. Companies can be checked and get a certificate to prove it.",
+      "os": "ISO 9001 = the quality rule book",
+      "p": "📜🏅"
+     },
+     {
+      "t": "1:15",
+      "e": "🎂",
+      "v": "Six birthday candles light up one by one: 1987, 1994, 2000, 2008, 2015, 2026.",
+      "n": "Let's count the birthdays. 1987, 1994, 2000, 2008, 2015 and now 2026. Six candles, so ISO 9001:2026 is the sixth edition.",
+      "os": "6 editions → 2026 is the 6th",
+      "p": "🕯️🎈🎉"
+     },
+     {
+      "t": "1:40",
+      "e": "✨",
+      "v": "Five sparkling cards appear one by one.",
+      "n": "What's new? Quality culture and doing the right thing. Risks and opportunities handled separately. Better planning for changes. Key words explained inside the standard. And thinking about whether climate change matters to us.",
+      "os": "Culture & ethics · Risks vs opportunities · Change planning · Key terms · Climate",
+      "p": "💛⚖️🔧"
+     },
+     {
+      "t": "2:10",
+      "e": "🚪",
+      "v": "Seven doors numbered 4 to 10 open in a row.",
+      "n": "The rules live in seven main chapters, numbered 4 to 10: our world, leadership, planning, support, doing the work, checking, and improving.",
+      "os": "Clauses 4–10 = the requirements",
+      "p": "4️⃣➡️🔟"
+     },
+     {
+      "t": "2:35",
+      "e": "⏱️",
+      "v": "Quinn holds a stopwatch.",
+      "n": "Ready for a speed round? Let's play Myth or Fact!",
+      "os": "Next: Read → Play",
+      "p": "🙅👍"
+     }
+    ],
+    "stop": {
+     "after": 4,
+     "q": "How many editions of ISO 9001 have there been, counting 2026?",
+     "options": [
+      "Three",
+      "Six",
+      "Ten"
+     ],
+     "a": 1,
+     "why": "1987, 1994, 2000, 2008, 2015 and 2026. That makes six."
+    }
+   },
+   "game": {
+    "type": "mythfact",
+    "name": "Myth or Fact Speed Round",
+    "e": "⏱️",
+    "seconds": 75,
+    "how": "Beat the 75-second clock! Decide if each statement is a Myth or a Fact. 10 statements.",
+    "items": [
+     {
+      "s": "ISO stands for 'Institute of Standard Operations'.",
+      "fact": false,
+      "why": "ISO is the International Organization for Standardization; the name comes from Greek 'isos', equal."
+     },
+     {
+      "s": "ISO 9001 is only for big factories.",
+      "fact": false,
+      "why": "Any organization, of any size or type, can use it."
+     },
+     {
+      "s": "ISO 9001:2026 is the sixth edition.",
+      "fact": true,
+      "why": "It was published in September 2026."
+     },
+     {
+      "s": "ISO 9001:2026 is the tenth edition.",
+      "fact": false,
+      "why": "1987, 1994, 2000, 2008, 2015, 2026: it is the sixth."
+     },
+     {
+      "s": "Quality is only the quality department's job.",
+      "fact": false,
+      "why": "Quality is everyone's job."
+     },
+     {
+      "s": "The 2026 edition adds quality culture and ethical behaviour.",
+      "fact": true,
+      "why": "It is now part of leadership and awareness."
+     },
+     {
+      "s": "Companies can be certified to ISO 9001.",
+      "fact": true,
+      "why": "An independent certification body checks them."
+     },
+     {
+      "s": "The requirements are in clauses 4 to 10.",
+      "fact": true,
+      "why": "Clauses 1–3 set the scene."
+     },
+     {
+      "s": "Once certified, a company never needs to improve.",
+      "fact": false,
+      "why": "Continual improvement is a requirement."
+     },
+     {
+      "s": "ISO 9001 tells you exactly how to make your product.",
+      "fact": false,
+      "why": "It says what a QMS needs; each company decides how."
+     }
+    ]
+   }
+  },
+  "m3": {
+   "badge": {
+    "name": "Principle Pro",
+    "e": "🌟"
+   },
+   "eli7": {
+    "e": "⚽",
+    "text": "Think of a football team. They listen to their fans (customer focus). They have a coach (leadership). Everyone plays (engagement of people). They pass the ball in order (process approach). They practise to get better (improvement). They watch the score (evidence). And they are friendly with helpers like the people who make the ball (relationship management)."
+   },
+   "video": {
+    "title": "The Seven Golden Rules",
+    "duration": "3:00",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "🏅",
+      "v": "Quinn opens a treasure chest with seven glowing stars.",
+      "n": "Great quality companies follow seven golden rules. They're called the quality management principles. Let's meet them with a lemonade stand!",
+      "os": "7 quality management principles",
+      "p": "⭐⭐⭐"
+     },
+     {
+      "t": "0:20",
+      "e": "🍋",
+      "v": "A kid at a lemonade stand asks a customer what they like; a parent points the way.",
+      "n": "Rule 1, customer focus: ask what people want and give it to them. Rule 2, leadership: a good leader shows everyone where we're going.",
+      "os": "1 Customer focus · 2 Leadership",
+      "p": "🧒👂🧭"
+     },
+     {
+      "t": "0:50",
+      "e": "🚂",
+      "v": "Friends each do a job; a toy train with connected cars.",
+      "n": "Rule 3, engagement of people: everyone helps and shares ideas. Rule 4, process approach: our steps connect like train cars, so each step must be done well.",
+      "os": "3 Engagement of people · 4 Process approach",
+      "p": "🧩🚃🚃"
+     },
+     {
+      "t": "1:20",
+      "e": "🌡️",
+      "v": "A staircase going up; a thermometer instead of a guess bubble.",
+      "n": "Rule 5, improvement: get a little better every day. Rule 6, evidence-based decision-making: use facts and numbers, not guesses.",
+      "os": "5 Improvement · 6 Evidence-based decisions",
+      "p": "🪜📊"
+     },
+     {
+      "t": "1:50",
+      "e": "🤝",
+      "v": "The lemonade kid shakes hands with a lemon farmer.",
+      "n": "Rule 7, relationship management: be good partners with the people who help us, like the farmer who sells the lemons.",
+      "os": "7 Relationship management",
+      "p": "🧑‍🌾🍋"
+     },
+     {
+      "t": "2:15",
+      "e": "🃏",
+      "v": "All seven stars line up; Quinn shuffles cards.",
+      "n": "Seven rules, one goal: happy customers. Now let's match each rule to what it looks like at work!",
+      "os": "Next: Read → Play",
+      "p": "⭐🃏😊"
+     },
+     {
+      "t": "2:40",
+      "e": "🔤",
+      "v": "The letters C-L-E-P-I-E-R pop up, each next to its star.",
+      "n": "Here's a trick to remember all seven: C, L, E, P, I, E, R. Customer, Leadership, Engagement, Process, Improvement, Evidence, Relationships.",
+      "os": "C-L-E-P-I-E-R",
+      "p": "🧠✨"
+     }
+    ],
+    "stop": {
+     "after": 3,
+     "q": "“Use facts and numbers, not guesses.” Which rule is that?",
+     "options": [
+      "Evidence-based decision-making",
+      "Leadership",
+      "Customer focus"
+     ],
+     "a": 0,
+     "why": "Evidence means facts and data."
+    }
+   },
+   "game": {
+    "type": "match",
+    "name": "Principle Match-Up",
+    "e": "🃏",
+    "how": "Tap a principle, then tap the action that matches it. Match all 7 pairs.",
+    "pairs": [
+     [
+      "Customer focus",
+      "Asking customers what they need"
+     ],
+     [
+      "Leadership",
+      "The manager explains our quality goals"
+     ],
+     [
+      "Engagement of people",
+      "Sharing an idea in the team meeting"
+     ],
+     [
+      "Process approach",
+      "Knowing who gets your work next"
+     ],
+     [
+      "Improvement",
+      "Finding a simpler way to do a task"
+     ],
+     [
+      "Evidence-based decision-making",
+      "Checking defect numbers before deciding"
+     ],
+     [
+      "Relationship management",
+      "Working with a supplier to fix late parts"
+     ]
+    ]
+   }
+  },
+  "m4": {
+   "badge": {
+    "name": "Process Builder",
+    "e": "🧩"
+   },
+   "eli7": {
+    "e": "🥪",
+    "text": "A process is like making a sandwich. You need bread and filling (inputs). You put them together (activity). You get a sandwich (output) for someone hungry (customer). PDCA is four words: Plan what to make, Do it, Check if it tastes good, and Act to make it even better next time. Plan, Do, Check, Act. Then start again!"
+   },
+   "video": {
+    "title": "Every Job Is a Process",
+    "duration": "3:00",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "🔄",
+      "v": "Quinn at the lemonade stand, with arrows flowing left to right.",
+      "n": "Every job, big or small, is a process. A process takes something in, does something with it, and gives something out.",
+      "os": "Process = in → do → out",
+      "p": "➡️⚙️➡️"
+     },
+     {
+      "t": "0:20",
+      "e": "🍋",
+      "v": "Lemons, sugar and water labelled 'inputs'; squeezing and mixing labelled 'activities'.",
+      "n": "At the lemonade stand, lemons, sugar and water are the inputs. Squeezing, mixing and pouring are the activities.",
+      "os": "Inputs · Activities",
+      "p": "🧊🍬💧"
+     },
+     {
+      "t": "0:45",
+      "e": "🥤",
+      "v": "A cup of lemonade handed to a smiling neighbour; a shop icon on the far left.",
+      "n": "The cup of lemonade is the output, and the neighbour who buys it is the customer. The shop that sold us the lemons is a source of inputs.",
+      "os": "Outputs · Customers · Sources",
+      "p": "🏪➡️😊"
+     },
+     {
+      "t": "1:10",
+      "e": "👅",
+      "v": "A taste-test checkpoint flag in the middle of the process.",
+      "n": "Along the way we check: does it taste right? Checkpoints catch problems before the customer does.",
+      "os": "Checkpoints catch problems early",
+      "p": "🚩✅"
+     },
+     {
+      "t": "1:30",
+      "e": "⭕",
+      "v": "A big circle with four segments: Plan, Do, Check, Act; Quinn in the middle.",
+      "n": "Now meet PDCA. P is Plan: decide the recipe and the goal. D is Do: make and sell. C is Check: count cups and ask customers. A is Act: change what didn't work, maybe less sugar next time!",
+      "os": "P = Plan · D = Do · C = Check · A = Act",
+      "p": "📝🔨🔎🔧"
+     },
+     {
+      "t": "2:00",
+      "e": "🚫",
+      "v": "Four wrong words (Process, Data, Control, Audit) bounce off the circle; the right four stay.",
+      "n": "Careful! Some people think PDCA means Process, Data, Control, Audit. It doesn't. Say it with me: Plan, Do, Check, Act. Then around again!",
+      "os": "NOT Process-Data-Control-Audit",
+      "p": "❌❌✅"
+     },
+     {
+      "t": "2:20",
+      "e": "📘",
+      "v": "The circle maps onto chapter numbers; leadership sits in the centre.",
+      "n": "ISO 9001 works the same way. Planning is chapter 6, doing is 7 and 8, checking is 9, improving is 10, and leadership sits in the middle.",
+      "os": "Plan 6 · Do 7–8 · Check 9 · Act 10 · Leadership 5",
+      "p": "6️⃣7️⃣8️⃣9️⃣"
+     },
+     {
+      "t": "2:45",
+      "e": "🧩",
+      "v": "Quinn spins the PDCA wheel like a game spinner.",
+      "n": "Let's play: put each lemonade-stand job into the right part of the cycle!",
+      "os": "Next: Read → Play",
+      "p": "🎡🍋"
+     }
+    ],
+    "stop": {
+     "after": 4,
+     "q": "You count the cups you sold. Which PDCA step is that?",
+     "options": [
+      "Plan",
+      "Do",
+      "Check"
+     ],
+     "a": 2,
+     "why": "Counting and comparing results is Check."
+    }
+   },
+   "game": {
+    "type": "sort",
+    "name": "PDCA Lemonade Cycle",
+    "e": "🍋",
+    "how": "Put each lemonade-stand job into the right step of the cycle: Plan, Do, Check or Act. 8 cards.",
+    "bins": [
+     "Plan",
+     "Do",
+     "Check",
+     "Act"
+    ],
+    "items": [
+     [
+      "Decide to sell 50 cups on Saturday",
+      "Plan"
+     ],
+     [
+      "Write the recipe and buy lemons",
+      "Plan"
+     ],
+     [
+      "Squeeze, mix and pour the lemonade",
+      "Do"
+     ],
+     [
+      "Sell cups to the neighbours",
+      "Do"
+     ],
+     [
+      "Count how many cups were sold",
+      "Check"
+     ],
+     [
+      "Ask customers if it was too sweet",
+      "Check"
+     ],
+     [
+      "Use less sugar next week",
+      "Act"
+     ],
+     [
+      "Write the better recipe on the card",
+      "Act"
+     ]
+    ]
+   }
+  },
+  "m5": {
+   "badge": {
+    "name": "Future Thinker",
+    "e": "🔭"
+   },
+   "eli7": {
+    "e": "☂️",
+    "text": "Before a picnic, you look at the sky. Dark clouds? That's a risk: it hasn't rained yet, so you pack an umbrella. A new playground nearby? That's an opportunity, so you go and play! If your sandwich already got squashed, that's not a risk any more, it already happened. Grown-up companies also ask: could the weather getting hotter or wetter change how we work? That's thinking about climate change."
+   },
+   "video": {
+    "title": "Think Ahead: Risk and Climate",
+    "duration": "2:50",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "🧺",
+      "v": "Quinn packing a picnic basket, looking up at the sky.",
+      "n": "Good planners think ahead. Let's go on a picnic to see how.",
+      "os": "Think ahead!",
+      "p": "🥕🌤️"
+     },
+     {
+      "t": "0:15",
+      "e": "🌧️",
+      "v": "Dark clouds; Quinn grabs an umbrella.",
+      "n": "Dark clouds mean it might rain. That's a risk: something uncertain that could stop our plan. It hasn't happened yet, so we pack an umbrella.",
+      "os": "Risk = could happen, not yet happened",
+      "p": "☂️⛈️"
+     },
+     {
+      "t": "0:35",
+      "e": "🛝",
+      "v": "Sun comes out; a new playground appears.",
+      "n": "Oh look, a new playground! That's an opportunity: something that could make things better. Let's use it!",
+      "os": "Opportunity = a chance to do better",
+      "p": "🌞🎉"
+     },
+     {
+      "t": "0:55",
+      "e": "🥪",
+      "v": "A squashed sandwich in the basket.",
+      "n": "Uh-oh, the sandwich got squashed. That already happened, so it isn't a risk any more. When a requirement isn't met, we call it a nonconformity.",
+      "os": "Already happened = nonconformity",
+      "p": "😬💥"
+     },
+     {
+      "t": "1:15",
+      "e": "🏭",
+      "v": "Split screen at work: a machine with a warning sign; a shiny new tool.",
+      "n": "At work, a machine that might break is a risk, so we plan maintenance. A new tool that saves time is an opportunity, so we try it.",
+      "os": "Plan for risks · Grab opportunities",
+      "p": "🔧✨"
+     },
+     {
+      "t": "1:40",
+      "e": "🌎",
+      "v": "A globe with a thermometer, a flooded road and a delivery truck waiting.",
+      "n": "ISO 9001:2026 asks one special question about our world: is climate change a relevant issue for us? Floods, heat or storms could stop our work or our suppliers, and customers may ask about it too.",
+      "os": "Clause 4.1: Is climate change relevant to us?",
+      "p": "🌡️🌊🚚"
+     },
+     {
+      "t": "2:10",
+      "e": "📝",
+      "v": "A checklist titled 'Before we change anything'.",
+      "n": "And when we change something, we plan it first. Why are we changing? Who's responsible? Who needs to know? How will we check it worked?",
+      "os": "Plan every change first",
+      "p": "📋🤔"
+     },
+     {
+      "t": "2:35",
+      "e": "🎮",
+      "v": "Quinn holds three baskets labelled Risk, Opportunity and Already happened.",
+      "n": "Let's sort some cards into three baskets!",
+      "os": "Next: Read → Play",
+      "p": "🧺🧺🧺"
+     }
+    ],
+    "stop": {
+     "after": 3,
+     "q": "The sandwich is already squashed. Is that a risk?",
+     "options": [
+      "Yes, a big one",
+      "No, it already happened"
+     ],
+     "a": 1,
+     "why": "A risk has not happened yet. This is a nonconformity."
+    }
+   },
+   "game": {
+    "type": "sort",
+    "name": "Risk, Opportunity or Already Happened?",
+    "e": "⚖️",
+    "how": "Is it a risk (could go wrong), an opportunity (could make things better) or already happened (a nonconformity)? Sort all 10 cards.",
+    "bins": [
+     "Risk",
+     "Opportunity",
+     "Already happened"
+    ],
+    "items": [
+     [
+      "Only one person knows how to run the machine",
+      "Risk"
+     ],
+     [
+      "A new app could cut paperwork in half",
+      "Opportunity"
+     ],
+     [
+      "Heavier rains could flood the road to our warehouse",
+      "Risk"
+     ],
+     [
+      "A customer asks for a new product we could make",
+      "Opportunity"
+     ],
+     [
+      "Yesterday's batch was shipped with the wrong label",
+      "Already happened"
+     ],
+     [
+      "A supplier offers faster delivery at the same price",
+      "Opportunity"
+     ],
+     [
+      "Heat waves could stop our key supplier's factory",
+      "Risk"
+     ],
+     [
+      "A customer complained that the order arrived late",
+      "Already happened"
+     ],
+     [
+      "Our key supplier might close down",
+      "Risk"
+     ],
+     [
+      "Moving tools closer could save walking time",
+      "Opportunity"
+     ]
+    ]
+   }
+  },
+  "m6": {
+   "badge": {
+    "name": "Culture Champion",
+    "e": "💛"
+   },
+   "eli7": {
+    "e": "✋",
+    "text": "Count on one hand. 1: our promise to do good work. 2: my job in it. 3: what goes wrong if I skip steps. 4: our team's goals. 5: always be honest and do it right, even when nobody is looking."
+   },
+   "video": {
+    "title": "You Are Part of Quality",
+    "duration": "2:50",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "🙋",
+      "v": "Quinn points at the viewer.",
+      "n": "Here's a secret: quality isn't just a department. It's you! ISO 9001 says everyone should know five things.",
+      "os": "Quality is everyone's job",
+      "p": "🏢❤️"
+     },
+     {
+      "t": "0:15",
+      "e": "✋",
+      "v": "A big hand; each finger lights up as it is named.",
+      "n": "One: our quality policy, our promise. Two: how your work helps. Three: what happens if we don't follow the rules. Four: our quality goals.",
+      "os": "1 Policy · 2 Your part · 3 Consequences · 4 Goals",
+      "p": "☝️🎯"
+     },
+     {
+      "t": "0:45",
+      "e": "💛",
+      "v": "The thumb lights up gold with a 'NEW' sticker.",
+      "n": "And five, new in 2026: quality culture and ethical behaviour. That means doing the right thing, even when no one is watching.",
+      "os": "5 Quality culture & ethics — NEW",
+      "p": "🌟🆕"
+     },
+     {
+      "t": "1:05",
+      "e": "🔗",
+      "v": "A chain of hands passing a box to a happy customer; one hand drops it and the customer frowns.",
+      "n": "Fingers two and three are the ones people forget. Your work is a link in the chain to the customer. And if you skip a step, the whole chain feels it: rework, complaints, even safety problems.",
+      "os": "Don't forget: 2 your part · 3 the consequences",
+      "p": "🤝📦😊"
+     },
+     {
+      "t": "1:30",
+      "e": "📦",
+      "v": "A worker spots a scratched part, sets it aside and tells the supervisor.",
+      "n": "Meet Sam. Sam finds a scratched part just before home time. Sam doesn't hide it. Sam sets it aside and tells the supervisor. That's quality culture!",
+      "os": "Spot it · Stop it · Say it",
+      "p": "🔎🛑🗣️"
+     },
+     {
+      "t": "2:00",
+      "e": "📋",
+      "v": "An honest record being written; a speech bubble with an idea.",
+      "n": "We write honest records, we speak up about problems, and we share ideas. Nobody gets in trouble for reporting a problem.",
+      "os": "Be honest · Speak up · Share ideas",
+      "p": "💡🗣️"
+     },
+     {
+      "t": "2:25",
+      "e": "🛤️",
+      "v": "A path splitting into two roads.",
+      "n": "Now it's your turn to choose. Let's play Culture Choices!",
+      "os": "Next: Read → Play",
+      "p": "🤔➡️"
+     }
+    ],
+    "stop": {
+     "after": 3,
+     "q": "You skip a step at work. Who can feel it?",
+     "options": [
+      "Nobody",
+      "Only you",
+      "The whole chain, up to the customer"
+     ],
+     "a": 2,
+     "why": "Your work is a link in the chain."
+    }
+   },
+   "game": {
+    "type": "scenario",
+    "name": "Culture Choices",
+    "e": "🛤️",
+    "how": "Read each situation and choose what you would do. 5 situations.",
+    "steps": [
+     {
+      "s": "You notice the label on a box is wrong. It's almost home time.",
+      "c": [
+       [
+        "Ship it. Nobody will notice.",
+        0,
+        "A wrong label can reach a customer and cause real harm."
+       ],
+       [
+        "Stop, set the box aside and tell your supervisor.",
+        2,
+        "Spot it, stop it, say it. That's quality culture!"
+       ],
+       [
+        "Fix the label quietly and tell no one.",
+        1,
+        "Fixing is good, but reporting helps find why it happened."
+       ]
+      ]
+     },
+     {
+      "s": "You forgot to fill in a check sheet yesterday. Your supervisor asks for it.",
+      "c": [
+       [
+        "Fill it in now with yesterday's date.",
+        0,
+        "That would be a false record. Records must be honest."
+       ],
+       [
+        "Tell the truth and ask how to correct it properly.",
+        2,
+        "Honesty first. Your supervisor can help fix it the right way."
+       ],
+       [
+        "Say the sheet was lost.",
+        0,
+        "Hiding the problem stops us from fixing it."
+       ]
+      ]
+     },
+     {
+      "s": "A teammate says: \"Awareness just means knowing the quality policy and our objectives.\"",
+      "c": [
+       [
+        "Agree. That's everything.",
+        0,
+        "Clause 7.3 has five items, not two."
+       ],
+       [
+        "Add: we also need to know how our work contributes, the consequences of not conforming, and quality culture and ethics.",
+        2,
+        "Exactly. All five items, every person."
+       ],
+       [
+        "Say awareness is only for supervisors.",
+        0,
+        "Awareness is required for every person doing work under the organization's control."
+       ]
+      ]
+     },
+     {
+      "s": "A new teammate asks why we follow the checklist.",
+      "c": [
+       [
+        "\"Just because. Those are the rules.\"",
+        1,
+        "True, but explaining why helps people care."
+       ],
+       [
+        "Explain how the checklist keeps customers safe and happy.",
+        2,
+        "Great! Sharing knowledge builds quality culture."
+       ],
+       [
+        "\"Don't worry, it's optional.\"",
+        0,
+        "Checklists are part of our requirements."
+       ]
+      ]
+     },
+     {
+      "s": "You have an idea to make your job faster and safer.",
+      "c": [
+       [
+        "Keep it to yourself.",
+        0,
+        "Your idea could help everyone!"
+       ],
+       [
+        "Share it with your team or the suggestion system.",
+        2,
+        "Yes! Ideas go through the proper change process."
+       ],
+       [
+        "Change the process on your own today.",
+        1,
+        "Great idea, but changes need to be planned and approved first."
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "m7": {
+   "badge": {
+    "name": "Problem Patroller",
+    "e": "🚨"
+   },
+   "eli7": {
+    "e": "🎂",
+    "text": "Instructions are like a recipe: they tell you how. A record is like a photo of your finished cake: it shows what you did. If the cake burns, you don't hide it. You tell a grown-up, find out why (the oven was too hot!), and fix it so it doesn't happen again."
+   },
+   "video": {
+    "title": "Write It Down, Fix It Right",
+    "duration": "2:50",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "📄",
+      "v": "Quinn holds a recipe card in one hand and a photo of a cake in the other.",
+      "n": "In quality we keep two kinds of information. Instructions tell us how to do the work, like a recipe. Records prove what we did, like a photo of the cake.",
+      "os": "Instructions = how · Records = proof",
+      "p": "📸🎂"
+     },
+     {
+      "t": "0:25",
+      "e": "✍️",
+      "v": "Hands filling in a form neatly; an old version crossed out and binned.",
+      "n": "Good habits: use the newest version, write things down when you do them, write clearly, and never hide or erase mistakes.",
+      "os": "Newest version · Write it now · Write clearly",
+      "p": "🗂️🖊️"
+     },
+     {
+      "t": "0:55",
+      "e": "🔥",
+      "v": "A burnt cake comes out of the oven.",
+      "n": "Uh-oh, the cake burned. When something doesn't meet the requirement, we call it a nonconformity. Don't panic! There are six steps.",
+      "os": "Nonconformity = not meeting a requirement",
+      "p": "🎂💨"
+     },
+     {
+      "t": "1:15",
+      "e": "🚦",
+      "v": "Six stepping stones light up one at a time.",
+      "n": "Step 1, spot it and stop. Step 2, report it. Step 3, contain and correct it. Step 4, find the root cause. Step 5, take corrective action. Step 6, check that it worked.",
+      "os": "Spot · Report · Contain · Root cause · Fix · Verify",
+      "p": "🪨🪨🪨"
+     },
+     {
+      "t": "1:50",
+      "e": "❓",
+      "v": "A curious kid asks 'Why?' five times; a trail leads to the oven dial.",
+      "n": "To find the root cause, ask 'why' five times. Why did it burn? The oven was too hot. Why? The dial was wrong. Why? Nobody checked it. Now we can fix the real cause.",
+      "os": "Ask WHY five times",
+      "p": "🌡️🔎"
+     },
+     {
+      "t": "2:30",
+      "e": "🚨",
+      "v": "Quinn puts on a patrol cap.",
+      "n": "Your job is steps 1 and 2, every time. Let's join the Problem Patrol!",
+      "os": "Next: Read → Play",
+      "p": "👮🔦"
+     }
+    ],
+    "stop": {
+     "after": 2,
+     "q": "The cake burned. What should you do first?",
+     "options": [
+      "Hide it",
+      "Stop and tell someone",
+      "Bake another one quietly"
+     ],
+     "a": 1,
+     "why": "Spot it, stop, and report it."
+    }
+   },
+   "game": {
+    "type": "sequence",
+    "name": "Problem Patrol",
+    "e": "🚨",
+    "how": "Tap the six steps in the right order, from first to last.",
+    "steps": [
+     "Spot the problem and stop",
+     "Report it",
+     "Contain and correct",
+     "Find the root cause",
+     "Take corrective action",
+     "Check that it worked"
+    ]
+   }
+  },
+  "m8": {
+   "badge": {
+    "name": "Waste Hunter",
+    "e": "🎯"
+   },
+   "eli7": {
+    "e": "🧹",
+    "text": "Kaizen means 'change for the better'. It's like tidying your room a little bit every day instead of one huge messy clean-up. Waste is anything that makes work slower or harder without making it better, like walking back and forth because your toys are in the wrong place."
+   },
+   "video": {
+    "title": "Get a Little Better Every Day",
+    "duration": "2:45",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "🪜",
+      "v": "Quinn climbs small steps up a staircase.",
+      "n": "Getting better doesn't need giant leaps. Small steps every day add up. That's called kaizen: change for the better.",
+      "os": "Kaizen = small steps, every day",
+      "p": "🌱📈"
+     },
+     {
+      "t": "0:25",
+      "e": "🧸",
+      "v": "A messy toy room: toys everywhere, a kid walking back and forth.",
+      "n": "Waste is anything that takes time or money but doesn't make things better for the customer. Lean thinking helps us spot eight kinds of waste.",
+      "os": "Waste adds cost, not value",
+      "p": "🚶💤"
+     },
+     {
+      "t": "0:50",
+      "e": "🔤",
+      "v": "The word DOWNTIME appears letter by letter, each with a tiny cartoon.",
+      "n": "Remember them with DOWNTIME: Defects, Overproduction, Waiting, Non-used talent, Transportation, Inventory, Motion, and Extra processing.",
+      "os": "D-O-W-N-T-I-M-E",
+      "p": "🗑️⏳📦"
+     },
+     {
+      "t": "1:30",
+      "e": "✨",
+      "v": "The toy room gets sorted into labelled boxes.",
+      "n": "5S keeps our workplace neat: Sort, Set in order, Shine, Standardize and Sustain. A place for everything, and everything in its place.",
+      "os": "5S: Sort · Set · Shine · Standardize · Sustain",
+      "p": "📦🏷️🧹"
+     },
+     {
+      "t": "1:55",
+      "e": "🔬",
+      "v": "A detective board with five steps for a big problem.",
+      "n": "For bigger problems, Six Sigma teams use DMAIC: Define, Measure, Analyze, Improve and Control.",
+      "os": "DMAIC for big problems",
+      "p": "📊🕵️"
+     },
+     {
+      "t": "2:20",
+      "e": "🎯",
+      "v": "Quinn with binoculars.",
+      "n": "Now grab your binoculars. Let's go on a Waste Hunt!",
+      "os": "Next: Read → Play",
+      "p": "🔭🌿"
+     }
+    ],
+    "stop": {
+     "after": 2,
+     "q": "Your team waits two hours for a signature. Which waste is it?",
+     "options": [
+      "Waiting",
+      "Defects",
+      "Motion"
+     ],
+     "a": 0,
+     "why": "Waiting is the W in DOWNTIME."
+    }
+   },
+   "game": {
+    "type": "pick",
+    "name": "Waste Hunt",
+    "e": "🎯",
+    "how": "Read each scene and pick which of the 8 wastes you spot. 8 scenes.",
+    "options": [
+     "Defects",
+     "Overproduction",
+     "Waiting",
+     "Non-utilized talent",
+     "Transportation",
+     "Inventory",
+     "Motion",
+     "Extra-processing"
+    ],
+    "items": [
+     [
+      "Boxes of parts are stacked to the ceiling for months.",
+      "Inventory"
+     ],
+     [
+      "An operator walks across the building to fetch a tool, many times a day.",
+      "Motion"
+     ],
+     [
+      "A report is printed in colour and bound, but the customer only wanted an email.",
+      "Extra-processing"
+     ],
+     [
+      "A pallet is moved to three different places before it is used.",
+      "Transportation"
+     ],
+     [
+      "The team waits two hours for a signature before they can start.",
+      "Waiting"
+     ],
+     [
+      "A batch must be fixed because a hole was drilled in the wrong place.",
+      "Defects"
+     ],
+     [
+      "The line makes 500 units when the customer ordered 300.",
+      "Overproduction"
+     ],
+     [
+      "An experienced worker is never asked for improvement ideas.",
+      "Non-utilized talent"
+     ]
+    ]
+   }
+  },
+  "m9": {
+   "badge": {
+    "name": "Audit Ace",
+    "e": "🩺"
+   },
+   "eli7": {
+    "e": "🩺",
+    "text": "An audit is like a check-up at the doctor. The doctor isn't trying to get you in trouble. They look, ask questions and check, so you stay healthy. Just answer honestly and show how you do things."
+   },
+   "video": {
+    "title": "Audits Are Health Check-ups",
+    "duration": "2:30",
+    "scenes": [
+     {
+      "t": "0:00",
+      "e": "🩺",
+      "v": "Quinn in a doctor's coat with a stethoscope on a building.",
+      "n": "Even healthy people go for check-ups. Companies do too! A quality check-up is called an audit.",
+      "os": "Audit = a health check-up for our QMS",
+      "p": "🏢❤️‍🩹"
+     },
+     {
+      "t": "0:20",
+      "e": "1️⃣",
+      "v": "Three doors labelled 1st, 2nd and 3rd party; the first opens to our own team.",
+      "n": "First-party audits are when we check ourselves. These are internal audits.",
+      "os": "1st party = we check ourselves",
+      "p": "🚪🧑‍🤝‍🧑"
+     },
+     {
+      "t": "0:40",
+      "e": "2️⃣",
+      "v": "The second door opens to a customer with a clipboard.",
+      "n": "Second-party audits are when a customer checks us.",
+      "os": "2nd party = a customer checks us",
+      "p": "🚪🛒📋"
+     },
+     {
+      "t": "0:55",
+      "e": "3️⃣",
+      "v": "The third door opens to an independent auditor holding a certificate.",
+      "n": "Third-party audits are done by an independent certification body. If we pass, we get our ISO 9001 certificate.",
+      "os": "3rd party = independent certification",
+      "p": "🚪📜"
+     },
+     {
+      "t": "1:15",
+      "e": "🔎",
+      "v": "An auditor looks at a record, watches work, and chats with a worker.",
+      "n": "Auditors look for evidence: they read records, watch the work and ask questions. They check the system, not you as a person.",
+      "os": "Evidence: records · watching · asking",
+      "p": "📁👀🗣️"
+     },
+     {
+      "t": "1:40",
+      "e": "💬",
+      "v": "A worker calmly shows a work instruction to the auditor.",
+      "n": "Top tips: be honest, show how you really do your job, show your records, and if you don't know, say so and offer to find out. Never guess or make things up.",
+      "os": "Be honest · Show, don't tell · Never guess",
+      "p": "🙂📄"
+     },
+     {
+      "t": "2:10",
+      "e": "🎭",
+      "v": "Quinn hands the viewer an 'Auditor is here!' badge.",
+      "n": "Let's practise in the Audit Simulator. Then it's time for the Boss Level!",
+      "os": "Next: Read → Play → Boss Level",
+      "p": "🎬🏷️"
+     }
+    ],
+    "stop": {
+     "after": 3,
+     "q": "Who gives the ISO 9001 certificate?",
+     "options": [
+      "Our own team",
+      "A customer",
+      "An independent certification body"
+     ],
+     "a": 2,
+     "why": "That is a third-party audit."
+    }
+   },
+   "game": {
+    "type": "scenario",
+    "name": "Audit Simulator",
+    "e": "🎭",
+    "how": "An auditor visits your area. Choose the best answer to each question. 4 questions.",
+    "steps": [
+     {
+      "s": "Auditor: \"Can you show me how you check this product?\"",
+      "c": [
+       [
+        "\"Ask my boss.\"",
+        0,
+        "The auditor wants to see how YOU do your job."
+       ],
+       [
+        "Show the work instruction and do the check while explaining.",
+        2,
+        "Show, don't tell. Perfect!"
+       ],
+       [
+        "\"We just know how to do it.\"",
+        0,
+        "Auditors look for evidence, like instructions and records."
+       ]
+      ]
+     },
+     {
+      "s": "Auditor: \"What is our quality policy about?\"",
+      "c": [
+       [
+        "Explain it in your own words and show where it's posted.",
+        2,
+        "You know our promise and what it means for you."
+       ],
+       [
+        "Read it out word by word without explaining.",
+        1,
+        "Good that you found it, but say what it means for your job."
+       ],
+       [
+        "\"No idea, that's not my job.\"",
+        0,
+        "Knowing the policy is part of everyone's job (clause 7.3)."
+       ]
+      ]
+     },
+     {
+      "s": "Auditor: \"Where are the records for yesterday's checks?\"",
+      "c": [
+       [
+        "\"Give me a minute, I'll fill them in now.\"",
+        0,
+        "Never create records after the fact. That's falsifying."
+       ],
+       [
+        "Open the record system and show yesterday's completed checks.",
+        2,
+        "Records are proof. Well done!"
+       ],
+       [
+        "\"We don't keep those.\"",
+        0,
+        "Retained records show the work was done."
+       ]
+      ]
+     },
+     {
+      "s": "Auditor asks about something you really don't know.",
+      "c": [
+       [
+        "Guess confidently.",
+        0,
+        "A wrong guess can mislead the audit."
+       ],
+       [
+        "Make something up so you look good.",
+        0,
+        "Never make up information."
+       ],
+       [
+        "\"I'm not sure. Let me find the person who knows.\"",
+        2,
+        "Honest and helpful. That's the right answer."
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "boss": {
+  "name": "Boss Level: The Quality Gate",
+  "e": "🏰",
+  "badge": {
+   "name": "Quality Hero",
+   "e": "🏆"
+  },
+  "how": "Answer 10 questions, at least one from every level. Score 8 or more to open the Quality Gate and earn the Quality Hero badge. If you miss, replay the games you need and try again with new questions."
+ },
+ "persona": {
+  "name": "Maria, 24",
+  "role": "New production operator, week 1",
+  "facts": [
+   "Has never heard of ISO 9001 or a QMS",
+   "Learns best by watching and doing",
+   "Uses her phone more than a computer",
+   "Has 15–20 minute breaks to learn in",
+   "A little nervous about audits and 'getting it wrong'"
+  ],
+  "needs": [
+   "Simple words and lots of pictures",
+   "Short lessons she can finish in one sitting",
+   "Feeling of progress and reward",
+   "Examples from her real job"
+  ]
+ },
+ "principles": [
+  {
+   "k": "The 7-year-old test",
+   "d": "Every idea is first explained with a story a child would understand, then linked to work."
+  },
+  {
+   "k": "One idea per screen",
+   "d": "Short sentences, plain words, a reading level around grade 3–5 for core text."
+  },
+  {
+   "k": "Micro-learning",
+   "d": "Videos 2–3 minutes; every lesson under 5 minutes; a level takes about 12 minutes."
+  },
+  {
+   "k": "Show, then tell",
+   "d": "Pictures, animation and real examples come before definitions."
+  },
+  {
+   "k": "Learn by playing",
+   "d": "A game after every chapter turns knowledge into practice, with instant feedback."
+  },
+  {
+   "k": "Safe to fail",
+   "d": "Unlimited retries, encouraging feedback, no public leaderboard by default."
+  },
+  {
+   "k": "Accessible to all",
+   "d": "Captions and transcripts on every video, keyboard and screen-reader friendly, WCAG 2.2 AA."
+  }
+ ],
+ "evaluation": [
+  {
+   "k": "Level 1 · Reaction",
+   "d": "1-minute survey after the Boss Level: enjoyment, clarity, usefulness (target 4.2 of 5 or more)"
+  },
+  {
+   "k": "Level 2 · Learning",
+   "d": "Post-test: each priority item (climate change, PDCA, edition, awareness) 90% or more correct; KR-20 0.70 or more"
+  },
+  {
+   "k": "Level 3 · Behaviour",
+   "d": "Supervisor check at 30 days: states the policy, explains own contribution, reports problems, uses current documents"
+  },
+  {
+   "k": "Level 4 · Results",
+   "d": "Fewer awareness findings in internal audits (clause 9.2); more nonconformities reported early"
+  }
+ ]
+}

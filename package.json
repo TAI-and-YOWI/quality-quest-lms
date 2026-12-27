@@ -1,0 +1,28 @@
+{
+  "name": "quality-quest-lms",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Quality Quest: gamified ISO 9001:2026 awareness LMS for TAI & YOWI (BEST-TRN-001-d02)",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node server/dev.js",
+    "build": "node scripts/validate-content.js && node scripts/migrate.js",
+    "migrate": "node scripts/migrate.js",
+    "validate": "node scripts/validate-content.js",
+    "demo": "node scripts/build-demo.js",
+    "docs": "node scripts/build-docs.js",
+    "test": "node --test test/*.test.js",
+    "content:key": "node scripts/content.js key",
+    "content:lock": "node scripts/content.js lock",
+    "content:unlock": "node scripts/content.js unlock"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4"
+  }
+}
