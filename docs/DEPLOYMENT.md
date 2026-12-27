@@ -10,7 +10,7 @@ Code: `TAI-and-YOWI/quality-quest-lms` (public). Secrets and records never go in
 
 ## 1. Connect the project
 
-Before you start: the Vercel team must be on the Pro plan. Vercel does not connect a Hobby team to a repository owned by a GitHub organization, even a public one (https://vercel.com/docs/limits). A GitHub organization owner must also give Vercel's GitHub app access to this repository.
+The project is connected and deploys on the free Hobby plan (checked 27 December 2026). Two limits to know: Vercel's terms allow Hobby only for "personal or non-commercial use" (https://vercel.com/legal/terms), and its limits page says Hobby does not support organization repositories (https://vercel.com/docs/limits). Vercel may stop a Hobby project without notice, so keep the monthly records export below.
 
 1. Vercel > project `quality-quest-lms` > Settings > Git > connect `TAI-and-YOWI/quality-quest-lms`. `vercel.json` sets the build; change nothing.
 2. Storage > Create > Neon. Make a **new** database for this project. Do not reuse the document control database.
