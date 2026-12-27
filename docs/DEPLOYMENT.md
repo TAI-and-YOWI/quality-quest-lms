@@ -8,20 +8,23 @@ Code: `TAI-and-YOWI/quality-quest-lms` (public). Secrets and records never go in
 | Vercel settings | `CONTENT_KEY`, admin email and first password, database address |
 | Neon database | People, invitations, roles, progress, certificates, audit log |
 
-## 1. Create the project
+## 1. Connect the project
 
-1. Vercel > Add New > Project > import `quality-quest-lms`. `vercel.json` sets the build; change nothing.
+Before you start: the Vercel team must be on the Pro plan. Vercel does not connect a Hobby team to a repository owned by a GitHub organization, even a public one (https://vercel.com/docs/limits). A GitHub organization owner must also give Vercel's GitHub app access to this repository.
+
+1. Vercel > project `quality-quest-lms` > Settings > Git > connect `TAI-and-YOWI/quality-quest-lms`. `vercel.json` sets the build; change nothing.
 2. Storage > Create > Neon. Make a **new** database for this project. Do not reuse the document control database.
 3. Settings > Environment Variables, for Production:
 
 | Name | Value |
 |---|---|
-| `CONTENT_KEY` | From the course owner |
+| `CONTENT_KEY` | From the course owner (already set in the `quality-quest-lms` project) |
 | `ADMIN_EMAILS` | Email of the first System Admin |
 | `ADMIN_PASSWORD` | 12 characters or more, used for the first sign-in |
 | `APP_URL` | Only if you use your own domain |
 
 4. Deploy. The build checks the course and creates the tables. If it ran before the database was connected, deploy again.
+5. Settings > Deployment Protection: if the live address asks people for a Vercel login, learners cannot reach it. Do the first sign-in below, then limit the protection to preview deployments or add your own domain.
 
 Preview deployments: turn them off, or give them their own Neon branch and key, so tests never touch real records.
 
