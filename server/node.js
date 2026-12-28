@@ -3,6 +3,7 @@ import { randomBytes, createHash, scrypt, timingSafeEqual } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { promisify } from 'node:util';
 import { createApp } from './core.js';
+import { createMailer } from './mail.js';
 import { open } from './private-content.js';
 import { postgresStore } from './store-postgres.js';
 
@@ -20,18 +21,10 @@ export const loadContent = () => {
   const p = existsSync(at('private/course.json')) ? { course: j('private/course.json'), bank: j('private/question-bank.json') } : open(text('private.enc').replace(/\s/g, ''), process.env.CONTENT_KEY);
   return { course: p.course, game: j('game.json'), bank: p.bank, tracks: j('tracks.json') };
 };
-async function sendMail(to, subject, html) {
-  const { RESEND_API_KEY: key, MAIL_FROM: from } = process.env;
-  if (!key || !from) return false;
-  try {
-    const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ from, to, subject, html }) });
-    return r.ok;
-  } catch { return false; }
-}
 const appUrl = () => process.env.APP_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000');
 
 export function nodeApp(query, over = {}) {
-  return createApp({ store: postgresStore(query), content: loadContent(), randomToken, sha256, hashPassword, verifyPassword, sendMail, env: { ...process.env, APP_URL: appUrl() }, onError: (e) => console.error(e), ...over });
+  return createApp({ store: postgresStore(query), content: loadContent(), randomToken, sha256, hashPassword, verifyPassword, mail: createMailer(), env: { ...process.env, APP_URL: appUrl() }, onError: (e) => console.error(e), ...over });
 }
 
 const COOKIE = 'qq_session';

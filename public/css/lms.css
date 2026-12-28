@@ -75,3 +75,4 @@ fieldset{border:1px solid var(--line);min-width:0}.plainfs{border:0;padding:0;ma
 .cert+.navbtns{margin:18px 0 24px}
 @media(max-width:600px){.screen,.hero .screen{height:430px;padding-bottom:172px}}
 body.wait:before{content:"";position:fixed;left:0;top:0;height:4px;width:35%;background:var(--amber);z-index:99;animation:slidebar 1.1s infinite ease-in-out}@keyframes slidebar{from{transform:translateX(-100%)}to{transform:translateX(300%)}}body.wait{cursor:progress}
+.mailck{align-items:flex-start!important;margin:6px 0 16px!important}.mailck input{margin-top:5px}

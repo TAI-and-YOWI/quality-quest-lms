@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { PGlite } from '@electric-sql/pglite';
 import { migrate } from '../scripts/migrate.js';
+import { createMailer } from '../server/mail.js';
 import { nodeApp, httpHandler, loadContent } from '../server/node.js';
 import { videoSeconds, gameTotal, suggestTrack, MODULE_IDS } from '../public/js/rules.js';
 
@@ -133,6 +134,36 @@ test('password reset link signs out old sessions', async () => {
 test('a refresher archives the old record in the log', async () => {
   await good(post(admin, 'user-refresh', { id: newbie.id })); const me = await good(get(newbie.t, 'me')); assert.deepEqual(me.state.progress, {}); assert.equal(me.state.boss, null);
   const ev = (await good(get(auditor.t, 'audit'))).events.find((e) => e.action === 'user.refresher'); assert.equal(ev.detail.archived.complete, true); assert.equal(ev.detail.archived.boss.best, 9);
+});
+const outbox = []; let mailFails = {};
+const withMail = nodeApp(q, { now: () => new Date(clock), env: { ADMIN_EMAILS: '', APP_URL: 'https://lms.test' }, onError: (e) => errors.push(e), mail: { ready: true, from: 'QQ <t@x.co>', send: async (l) => l.map((m) => (mailFails[m.to] ? { ok: false, error: mailFails[m.to] } : (outbox.push(m), { ok: true }))) } });
+const mpost = (t, route, body) => withMail({ method: 'POST', route, body, token: t }), mget = (t, route) => withMail({ method: 'GET', route, token: t });
+test('email: off by default, and never sent unless the admin asks', async () => {
+  assert.equal((await good(get(admin, 'invites'))).mail.ready, false); await bad(post(admin, 'invites', { email: true, people: [{ email: 'e0@x.co' }] }), 409); await bad(post(admin, 'mail-test'), 409);
+  assert.ok(!(await good(get(admin, 'invites'))).invites.some((i) => i.email === 'e0@x.co'));
+  const r = await good(mpost(admin, 'invites', { people: [{ email: 'e0@x.co' }] })); assert.ok(r.results[0].link); assert.equal(outbox.length, 0);
+});
+test('email: join links go out, failures are shown and the emailed link works', async () => {
+  mailFails = { 'e2@x.co': 'The mail server refused this email.' };
+  const r = await good(mpost(trainer.t, 'invites', { email: true, people: [{ email: 'e1@x.co', name: '<b>Eve</b>', due_on: '2027-01-31' }, { email: 'e2@x.co' }, { email: 'nope' }] }));
+  assert.deepEqual(r.results.map((x) => !!x.mailed), [true, false, false]); assert.ok(r.results[1].link && r.results[1].mailError); assert.equal(outbox.length, 1);
+  const m = outbox[0]; assert.equal(m.to, 'e1@x.co'); assert.equal(m.replyTo, 'tra@x.co'); assert.ok(!m.html.includes('<b>Eve')); assert.match(m.text, /31 January 2027/); assert.ok(m.html.includes(r.results[0].link));
+  const L = (await good(mget(admin, 'invites'))).invites; assert.ok(L.find((i) => i.email === 'e1@x.co').mailed_at); assert.match(L.find((i) => i.email === 'e2@x.co').mail_error, /refused/);
+  const j = await post(null, 'join', { token: m.text.match(/#join-([0-9a-f]+)/)[1], name: 'Eve', password: PW }); assert.equal(j.status, 200);
+  await bad(mpost(newbie.t, 'invites', { email: true, people: [{ email: 'e9@x.co' }] }), 403); await bad(mpost(admin, 'invites', { email: true, people: Array.from({ length: 11 }, (_, i) => ({ email: `m${i}@x.co` })) }), 400);
+});
+test('email: send again makes a new link and cancels the old one', async () => {
+  mailFails = {}; const find = async () => (await good(mget(admin, 'invites'))).invites.find((i) => i.email === 'e2@x.co' && i.state === 'waiting');
+  const first = await find(), r = await good(mpost(trainer.t, 'invite-again', { id: first.id, email: true })); assert.ok(r.results[0].mailed);
+  const now2 = await find(); assert.notEqual(now2.id, first.id); assert.ok(now2.mailed_at); await bad(mpost(trainer.t, 'invite-again', { id: first.id, email: true }), 404); await bad(mpost(newbie.t, 'invite-again', { id: now2.id }), 403);
+  await good(mpost(admin, 'invites', { people: [{ email: 'e3@x.co', role: 'auditor' }] })); const a = (await good(mget(admin, 'invites'))).invites.find((i) => i.email === 'e3@x.co'); await bad(mpost(trainer.t, 'invite-again', { id: a.id, email: true }), 403);
+  clock += 15 * 864e5; const adm2 = await login('boss@x.co', 'first-admin-pass'), late = (await good(mget(adm2, 'invites'))).invites.find((i) => i.id === now2.id); assert.equal(late.state, 'expired'); assert.ok((await good(mpost(adm2, 'invite-again', { id: now2.id, email: true }))).results[0].mailed); clock -= 15 * 864e5;
+  assert.equal((await good(mpost(admin, 'mail-test'))).to, 'boss@x.co');
+  const ev = (await good(get(auditor.t, 'audit'))).events.map((e) => e.action); for (const x of ['invite.emailed', 'invite.email_failed', 'mail.test']) assert.ok(ev.includes(x), x);
+});
+test('email settings: mailbox, Resend or nothing', () => {
+  assert.equal(createMailer({}).ready, false); assert.equal(createMailer({ RESEND_API_KEY: 'k' }).ready, false); assert.equal(createMailer({ SMTP_USER: 'a@x.co' }).ready, false);
+  assert.equal(createMailer({ RESEND_API_KEY: 'k', MAIL_FROM: 'a@x.co' }).ready, true); assert.equal(createMailer({ SMTP_USER: 'a@x.co', SMTP_PASS: 'p' }).from, 'Quality Quest <a@x.co>');
 });
 test('the audit log cannot be changed or deleted', async () => { await assert.rejects(q("UPDATE events SET actor='x'", [])); await assert.rejects(q('DELETE FROM events', [])); });
 test('sign-in is slowed down after 10 wrong tries', async () => { for (let i = 0; i < 10; i++) await bad(post(null, 'login', { email: 'lead@x.co', password: 'x' }), 401); await bad(post(null, 'login', { email: 'lead@x.co', password: PW }), 429); clock += 16 * 60e3; await login('lead@x.co', PW); });

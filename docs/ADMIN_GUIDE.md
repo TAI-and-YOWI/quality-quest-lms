@@ -5,7 +5,10 @@
 Admin > Invite. Paste one person per line: `email, name, hire date`. Example: `maria@company.com, Maria Santos, 2026-12-01`.
 
 - **Experience track:** "Choose from hire date" gives Newbie (under 6 months), Novice (under 2 years), Experienced (under 5 years) or Tenured. Choose Career Shifter and Leader yourself, because a hire date cannot show them.
-- **Links** appear once, work once, and last 14 days. A new invitation cancels the old link.
+- **Email:** tick "Email each person their join link" and press Invite and send emails. The box is grey until email is set up (see DEPLOYMENT.md). Use Send me a test email first.
+- **Email column:** "Sent" means the mail service accepted the email. It does not prove that the person got or read it. "Not sent" shows the reason, and Email link tries again.
+- **Email again** makes a new link and cancels the old one. Use it for lost or expired invitations.
+- **Links** work once and last 14 days. When you do not email them, copy them right away, because they are shown only once.
 - **Team Leads** need a team name. They see the people with exactly the same team name.
 
 ## Roles

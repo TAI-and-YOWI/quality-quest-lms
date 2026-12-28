@@ -1,5 +1,6 @@
 // All LMS rules live here. No framework and no Node-only imports, so the same code runs on Vercel,
 // in the tests and inside the browser demo. Everything outside is injected through `deps`.
+import { inviteMail, resetMail, testMail } from './mail-text.js';
 import { MODULE_IDS, isDone, levelsDone, unlocked, bossUnlocked, totalXP, levelOf, starsFor, gameTotal, videoSeconds, suggestTrack } from '../public/js/rules.js';
 import { ROLES, can } from './permissions.js';
 
@@ -14,7 +15,7 @@ const emailOk = (e) => /^[^\s@<>"',;]+@[^\s@<>"',;]+\.[^\s@<>"',;]+$/.test(e) &&
 const dateOk = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
 
 export function createApp(deps) {
-  const { store, content, now = () => new Date(), randomToken, sha256, hashPassword, verifyPassword, env = {}, sendMail = async () => false, rand = Math.random } = deps;
+  const { store, content, now = () => new Date(), randomToken, sha256, hashPassword, verifyPassword, env = {}, mail = { ready: false, from: '', send: async (l) => l.map(() => ({ ok: false, error: 'Email is not set up.' })) }, rand = Math.random } = deps;
   const { course, game, bank, tracks } = content;
   const iso = (ms = 0) => new Date(now().getTime() + ms).toISOString();
   const day = (ms = 0) => deps.localDay ? deps.localDay(new Date(now().getTime() + ms)) : new Intl.DateTimeFormat('en-CA', { timeZone: env.APP_TIMEZONE || 'Asia/Taipei' }).format(new Date(now().getTime() + ms));
@@ -99,11 +100,19 @@ export function createApp(deps) {
   }
   async function makeInvite(by, f, kind = 'invite', user_id = null) {
     const token = randomToken(32);
-    const row = await store.insert('invites', { id: randomToken(12), kind, token_hash: await sha256(token), email: f.email, name: f.name || '', role: f.role, track: f.track, team: f.team || '', hired_on: f.hired_on || null, due_on: f.due_on || null, user_id, created_by: by.email, created_at: iso(), expires_at: iso((kind === 'reset' ? 1 : 14) * DAY), accepted_at: null, revoked_at: null });
-    const link = `${env.APP_URL || ''}/#join-${token}`;
-    const text = kind === 'reset' ? 'Set a new password' : 'Join Quality Quest';
-    const mailed = await sendMail(f.email, kind === 'reset' ? 'Quality Quest: set a new password' : 'You are invited to Quality Quest', `<p>Hello${f.name ? ' ' + f.name.replace(/[<>&"]/g, '') : ''},</p><p>${kind === 'reset' ? 'Use this link to set a new password. It works for 1 day.' : 'You are invited to Quality Quest, our short, game-based course on quality and ISO 9001:2026. No experience is needed. Your link works for 14 days.'}</p><p><a href="${link}">${text}</a></p>`);
-    return { id: row.id, email: f.email, link, mailed };
+    const row = await store.insert('invites', { id: randomToken(12), kind, token_hash: await sha256(token), email: f.email, name: f.name || '', role: f.role, track: f.track, team: f.team || '', hired_on: f.hired_on || null, due_on: f.due_on || null, user_id, created_by: by.email, created_at: iso(), expires_at: iso((kind === 'reset' ? 1 : 14) * DAY), accepted_at: null, revoked_at: null, mailed_at: null, mail_error: null });
+    return { id: row.id, email: f.email, link: `${env.APP_URL || ''}/#join-${token}` };
+  }
+  // Sends the links that were just made and records the result on each invitation.
+  async function mailInvites(by, list) { // list: [{ made, f }]
+    const org = (await settings()).orgName;
+    const res = await mail.send(list.map(({ made, f }) => inviteMail({ to: f.email, name: f.name, link: made.link, by, org, due: f.due_on })));
+    for (const [i, r] of res.entries()) {
+      const { made, f } = list[i];
+      await store.update('invites', { id: made.id }, r.ok ? { mailed_at: iso(), mail_error: null } : { mail_error: r.error });
+      await log(by.email, r.ok ? 'invite.emailed' : 'invite.email_failed', f.email, r.ok ? {} : { why: r.error });
+      Object.assign(made, { mailed: r.ok, mailError: r.ok ? null : r.error });
+    }
   }
   async function liveInvite(token) {
     const i = (await store.find('invites', { token_hash: await sha256(str(token, 100)) }))[0];
@@ -259,10 +268,12 @@ export function createApp(deps) {
       await store.insert('signoffs', { id: randomToken(12), user_id: p.id, by_id: user.id, by_name: user.name, at: iso(), items, note: str(body.note, 500) });
       await log(user.email, 'signoff', p.email, { items }); return { people: await peopleFor(user) };
     },
-    'GET invites': async ({ user }) => { need(user, 'invite'); return { invites: (await store.find('invites', { kind: 'invite' }, { order: 'created_at', desc: true, limit: 500 })).map((i) => ({ id: i.id, email: i.email, name: i.name, role: i.role, track: i.track, team: i.team, created_at: i.created_at, created_by: i.created_by, expires_at: i.expires_at, state: inviteState(i) })) }; },
+    'GET invites': async ({ user }) => { need(user, 'invite'); return { mail: { ready: mail.ready, from: mail.from }, invites: (await store.find('invites', { kind: 'invite' }, { order: 'created_at', desc: true, limit: 500 })).map((i) => ({ id: i.id, email: i.email, name: i.name, role: i.role, track: i.track, team: i.team, created_at: i.created_at, created_by: i.created_by, expires_at: i.expires_at, mailed_at: i.mailed_at || null, mail_error: i.mail_error || null, state: inviteState(i) })) }; },
     'POST invites': async ({ user, body }) => {
       need(user, 'invite');
       const rows = body.people; if (!Array.isArray(rows) || !rows.length || rows.length > 100) fail(400, 'Add 1 to 100 people at a time.');
+      const byMail = body.email === true; if (byMail && !mail.ready) fail(409, 'Email is not set up yet. Create the links and send them yourself.'); if (byMail && rows.length > 10) fail(400, 'Email up to 10 people in one request.');
+      const toMail = [];
       const out = [], seen = new Set();
       for (const r of rows) {
         const f = { email: str(r?.email, 160).toLowerCase(), name: str(r?.name, 100), role: r?.role || 'learner', track: r?.track || 'newbie', team: str(r?.team, 80), hired_on: str(r?.hired_on), due_on: str(r?.due_on) };
@@ -270,9 +281,27 @@ export function createApp(deps) {
         seen.add(f.email);
         if (bad) { out.push({ email: f.email || '(empty)', error: bad }); continue; }
         await store.update('invites', { email: f.email, kind: 'invite', accepted_at: null, revoked_at: null }, { revoked_at: iso() }); // only the newest link works
-        out.push(await makeInvite(user, f)); await log(user.email, 'invite.sent', f.email, { role: f.role, track: f.track, team: f.team });
+        const made = await makeInvite(user, f); out.push(made); toMail.push({ made, f }); await log(user.email, 'invite.sent', f.email, { role: f.role, track: f.track, team: f.team });
       }
+      if (byMail && toMail.length) await mailInvites(user, toMail);
       return { results: out };
+    },
+    // A link cannot be read back, so sending again makes a new link and cancels the old one.
+    'POST invite-again': async ({ user, body }) => {
+      need(user, 'invite');
+      const i = (await store.find('invites', { id: str(body.id), kind: 'invite', accepted_at: null, revoked_at: null }))[0] || fail(404, 'Invitation not found.');
+      if (!['learner', 'lead'].includes(i.role)) need(user, 'invite.staff');
+      if (body.email === true && !mail.ready) fail(409, 'Email is not set up yet. Create the link and send it yourself.');
+      if ((await store.find('users', { email: i.email }))[0]) fail(409, 'This person already has an account.');
+      if (!(await store.update('invites', { id: i.id, accepted_at: null, revoked_at: null }, { revoked_at: iso() })).length) fail(409, 'This invitation was just used or replaced.');
+      const made = await makeInvite(user, i); await log(user.email, 'invite.sent', i.email, { role: i.role, track: i.track, team: i.team, again: true });
+      if (body.email === true) await mailInvites(user, [{ made, f: i }]);
+      return { results: [made] };
+    },
+    'POST mail-test': async ({ user }) => {
+      need(user, 'invite'); if (!mail.ready) fail(409, 'Email is not set up yet.');
+      const [r] = await mail.send([testMail({ to: user.email, name: user.name, link: env.APP_URL || '' })]); await log(user.email, 'mail.test', user.email, { ok: r.ok });
+      if (!r.ok) fail(502, r.error); return { to: user.email };
     },
     'POST invite-cancel': async ({ user, body }) => { need(user, 'invite'); const i = (await store.find('invites', { id: str(body.id), accepted_at: null }))[0] || fail(404, 'Invitation not found.'); if (!['learner', 'lead'].includes(i.role)) need(user, 'invite.staff'); await store.update('invites', { id: i.id, accepted_at: null }, { revoked_at: iso() }); await log(user.email, 'invite.cancelled', i.email); return { ok: true }; },
     'POST user': async ({ user, body }) => {
@@ -290,7 +319,7 @@ export function createApp(deps) {
       if (p.status === 'disabled') await store.remove('sessions', { user_id: u.id });
       return { people: await peopleFor(user) };
     },
-    'POST user-reset-link': async ({ user, body }) => { need(user, 'user.edit'); const u = await targetUser(user, body.id); await store.update('invites', { user_id: u.id, kind: 'reset', accepted_at: null, revoked_at: null }, { revoked_at: iso() }); await log(user.email, 'password.reset_link', u.email); return makeInvite(user, u, 'reset', u.id); },
+    'POST user-reset-link': async ({ user, body }) => { need(user, 'user.edit'); const u = await targetUser(user, body.id); await store.update('invites', { user_id: u.id, kind: 'reset', accepted_at: null, revoked_at: null }, { revoked_at: iso() }); await log(user.email, 'password.reset_link', u.email); const made = await makeInvite(user, u, 'reset', u.id); if (!mail.ready) return { ...made, mailed: false }; const [r] = await mail.send([resetMail({ to: u.email, name: u.name, link: made.link, by: user })]); return { ...made, mailed: r.ok, mailError: r.error || null }; },
     'POST user-refresh': async ({ user, body }) => {
       // Starts the course again (annual refresher). The old results are copied into the append-only log first.
       need(user, 'user.edit');
