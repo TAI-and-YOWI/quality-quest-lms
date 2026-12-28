@@ -8,8 +8,8 @@ function build({ to, replyTo, subject, hello, lines, button, link, end }) {
 }
 const long = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const hi = (n) => (n ? `Hello ${n},` : 'Hello,');
-export const inviteMail = ({ to, name, link, by, sender, org, due }) => build({ to, replyTo: by.email, subject: 'Your invitation to Quality Quest', hello: hi(name), button: 'Join Quality Quest', link,
-  lines: [`${sender} invites you to Quality Quest, the ${org} course on quality and ISO 9001:2026. You learn with short videos and games, and you do not need any experience.`, `Open your link, choose a password and start Level 1.${due ? ` Please finish by ${long(due)}.` : ''}`],
+export const inviteMail = ({ to, name, link, by, sender, due }) => build({ to, replyTo: by.email, subject: 'Your invitation to Quality Quest', hello: hi(name), button: 'Join Quality Quest', link,
+  lines: [`${sender} invites you to Quality Quest, our course on quality and ISO 9001:2026. You learn with short videos and games, and you do not need any experience.`, `Open your link, choose a password and start Level 1.${due ? ` Please finish by ${long(due)}.` : ''}`],
   end: ['This link is only for you. It works once, for 14 days, so please do not forward it.', 'Questions? Reply to this email.'] });
 export const resetMail = ({ to, name, link, by }) => build({ to, replyTo: by.email, subject: 'Set a new Quality Quest password', hello: hi(name), button: 'Set a new password', link,
   lines: ['Your training admin made this link so you can set a new password.'], end: ['The link works once, for 1 day. Your old password works until you use it.', 'If you did not ask for this, reply to this email and tell us.'] });

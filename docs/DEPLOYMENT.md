@@ -50,7 +50,7 @@ Add these in Vercel > Settings > Environment Variables, for Production, then red
 
 **Resend.** Verify your domain at resend.com, then set `RESEND_API_KEY` and `MAIL_FROM`, for example `training@company.com`.
 
-If both are set, the mailbox is used. The sender name is "QMS Quest" until you change it in Admin > Course settings; people can still see the address behind it. Then open Admin > Invite and press Send me a test email.
+If both are set, the mailbox is used. The sender name is "TAI & YOWI Learning" until you change it in Admin > Course settings; people can still see the address behind it. Then open Admin > Invite and press Send me a test email.
 
 ## Because the repository is public
 

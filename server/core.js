@@ -7,7 +7,7 @@ import { ROLES, can } from './permissions.js';
 const DAY = 864e5;
 const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 const PLAY_RATE = 1.5; // fastest playback speed the player offers
-const DEFAULTS = { passMark: 8, tracks: {}, videos: {}, orgName: 'TAI & YOWI', senderName: 'QMS Quest' };
+const DEFAULTS = { passMark: 8, tracks: {}, videos: {}, orgName: 'TAI & YOWI', senderName: 'TAI & YOWI Learning' };
 class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 const fail = (s, m) => { throw new Fail(s, m); };
 const str = (v, max = 200) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
@@ -105,8 +105,8 @@ export function createApp(deps) {
   }
   // Sends the links that were just made and records the result on each invitation.
   async function mailInvites(by, list) { // list: [{ made, f }]
-    const { orgName: org, senderName: sender } = await settings();
-    const res = await mail.send(list.map(({ made, f }) => inviteMail({ to: f.email, name: f.name, link: made.link, by, sender, org, due: f.due_on })), sender);
+    const sender = (await settings()).senderName;
+    const res = await mail.send(list.map(({ made, f }) => inviteMail({ to: f.email, name: f.name, link: made.link, by, sender, due: f.due_on })), sender);
     for (const [i, r] of res.entries()) {
       const { made, f } = list[i];
       await store.update('invites', { id: made.id }, r.ok ? { mailed_at: iso(), mail_error: null } : { mail_error: r.error });
