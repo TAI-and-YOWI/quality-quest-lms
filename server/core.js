@@ -7,7 +7,7 @@ import { ROLES, can } from './permissions.js';
 const DAY = 864e5;
 const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 const PLAY_RATE = 1.5; // fastest playback speed the player offers
-const DEFAULTS = { passMark: 8, tracks: {}, videos: {}, orgName: 'TAI & YOWI' };
+const DEFAULTS = { passMark: 8, tracks: {}, videos: {}, orgName: 'TAI & YOWI', senderName: 'QMS Quest' };
 class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 const fail = (s, m) => { throw new Fail(s, m); };
 const str = (v, max = 200) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
@@ -105,8 +105,8 @@ export function createApp(deps) {
   }
   // Sends the links that were just made and records the result on each invitation.
   async function mailInvites(by, list) { // list: [{ made, f }]
-    const org = (await settings()).orgName;
-    const res = await mail.send(list.map(({ made, f }) => inviteMail({ to: f.email, name: f.name, link: made.link, by, org, due: f.due_on })));
+    const { orgName: org, senderName: sender } = await settings();
+    const res = await mail.send(list.map(({ made, f }) => inviteMail({ to: f.email, name: f.name, link: made.link, by, sender, org, due: f.due_on })), sender);
     for (const [i, r] of res.entries()) {
       const { made, f } = list[i];
       await store.update('invites', { id: made.id }, r.ok ? { mailed_at: iso(), mail_error: null } : { mail_error: r.error });
@@ -268,7 +268,7 @@ export function createApp(deps) {
       await store.insert('signoffs', { id: randomToken(12), user_id: p.id, by_id: user.id, by_name: user.name, at: iso(), items, note: str(body.note, 500) });
       await log(user.email, 'signoff', p.email, { items }); return { people: await peopleFor(user) };
     },
-    'GET invites': async ({ user }) => { need(user, 'invite'); return { mail: { ready: mail.ready, from: mail.from }, invites: (await store.find('invites', { kind: 'invite' }, { order: 'created_at', desc: true, limit: 500 })).map((i) => ({ id: i.id, email: i.email, name: i.name, role: i.role, track: i.track, team: i.team, created_at: i.created_at, created_by: i.created_by, expires_at: i.expires_at, mailed_at: i.mailed_at || null, mail_error: i.mail_error || null, state: inviteState(i) })) }; },
+    'GET invites': async ({ user }) => { need(user, 'invite'); return { mail: { ready: mail.ready, from: mail.from, name: (await settings()).senderName }, invites: (await store.find('invites', { kind: 'invite' }, { order: 'created_at', desc: true, limit: 500 })).map((i) => ({ id: i.id, email: i.email, name: i.name, role: i.role, track: i.track, team: i.team, created_at: i.created_at, created_by: i.created_by, expires_at: i.expires_at, mailed_at: i.mailed_at || null, mail_error: i.mail_error || null, state: inviteState(i) })) }; },
     'POST invites': async ({ user, body }) => {
       need(user, 'invite');
       const rows = body.people; if (!Array.isArray(rows) || !rows.length || rows.length > 100) fail(400, 'Add 1 to 100 people at a time.');
@@ -300,7 +300,7 @@ export function createApp(deps) {
     },
     'POST mail-test': async ({ user }) => {
       need(user, 'invite'); if (!mail.ready) fail(409, 'Email is not set up yet.');
-      const [r] = await mail.send([testMail({ to: user.email, name: user.name, link: env.APP_URL || '' })]); await log(user.email, 'mail.test', user.email, { ok: r.ok });
+      const [r] = await mail.send([testMail({ to: user.email, name: user.name, link: env.APP_URL || '' })], (await settings()).senderName); await log(user.email, 'mail.test', user.email, { ok: r.ok });
       if (!r.ok) fail(502, r.error); return { to: user.email };
     },
     'POST invite-cancel': async ({ user, body }) => { need(user, 'invite'); const i = (await store.find('invites', { id: str(body.id), accepted_at: null }))[0] || fail(404, 'Invitation not found.'); if (!['learner', 'lead'].includes(i.role)) need(user, 'invite.staff'); await store.update('invites', { id: i.id, accepted_at: null }, { revoked_at: iso() }); await log(user.email, 'invite.cancelled', i.email); return { ok: true }; },
@@ -319,7 +319,7 @@ export function createApp(deps) {
       if (p.status === 'disabled') await store.remove('sessions', { user_id: u.id });
       return { people: await peopleFor(user) };
     },
-    'POST user-reset-link': async ({ user, body }) => { need(user, 'user.edit'); const u = await targetUser(user, body.id); await store.update('invites', { user_id: u.id, kind: 'reset', accepted_at: null, revoked_at: null }, { revoked_at: iso() }); await log(user.email, 'password.reset_link', u.email); const made = await makeInvite(user, u, 'reset', u.id); if (!mail.ready) return { ...made, mailed: false }; const [r] = await mail.send([resetMail({ to: u.email, name: u.name, link: made.link, by: user })]); return { ...made, mailed: r.ok, mailError: r.error || null }; },
+    'POST user-reset-link': async ({ user, body }) => { need(user, 'user.edit'); const u = await targetUser(user, body.id); await store.update('invites', { user_id: u.id, kind: 'reset', accepted_at: null, revoked_at: null }, { revoked_at: iso() }); await log(user.email, 'password.reset_link', u.email); const made = await makeInvite(user, u, 'reset', u.id); if (!mail.ready) return { ...made, mailed: false }; const [r] = await mail.send([resetMail({ to: u.email, name: u.name, link: made.link, by: user })], (await settings()).senderName); return { ...made, mailed: r.ok, mailError: r.error || null }; },
     'POST user-refresh': async ({ user, body }) => {
       // Starts the course again (annual refresher). The old results are copied into the append-only log first.
       need(user, 'user.edit');
@@ -334,6 +334,7 @@ export function createApp(deps) {
       need(user, 'settings.write');
       const cur = await settings(), b = body.settings || {}, next = { ...cur, tracks: { ...cur.tracks }, videos: { ...cur.videos } };
       if (b.orgName !== undefined) next.orgName = str(b.orgName, 80) || fail(400, 'Type the organization name.');
+      if (b.senderName !== undefined) next.senderName = str(b.senderName, 60).replace(/[<>"\\\r\n]/g, '').trim() || fail(400, 'Type the sender name.');
       if (b.passMark !== undefined) next.passMark = [8, 9, 10].includes(b.passMark) ? b.passMark : fail(400, 'The pass mark can be 8, 9 or 10.');
       for (const [id, c] of Object.entries(b.tracks || {})) {
         if (!trackIds.includes(id)) fail(400, 'Unknown track.');

@@ -39,7 +39,7 @@ Preview deployments: turn them off, or give them their own Neon branch and key, 
 
 Add these in Vercel > Settings > Environment Variables, for Production, then redeploy. Mark the password or key as Sensitive.
 
-**A company Gmail mailbox.** Use a shared mailbox such as training@, not a personal one. Turn on 2-Step Verification for it, then create an app password at https://myaccount.google.com/apppasswords. If that page is not available, ask your Google Workspace admin.
+**A company Gmail mailbox.** A shared mailbox such as training@ is best, because it still works when someone leaves. Your own work mailbox also works. Turn on 2-Step Verification for it, then create an app password at https://myaccount.google.com/apppasswords. If that page is not available, ask your Google Workspace admin.
 
 | Name | Value |
 |---|---|
@@ -48,9 +48,9 @@ Add these in Vercel > Settings > Environment Variables, for Production, then red
 
 **Another mail provider.** Also set `SMTP_HOST` and `SMTP_PORT` (465 or 587; Vercel blocks port 25). The provider must allow sign-in with a password over SMTP.
 
-**Resend.** Verify your domain at resend.com, then set `RESEND_API_KEY` and `MAIL_FROM`, for example `Quality Quest <training@company.com>`.
+**Resend.** Verify your domain at resend.com, then set `RESEND_API_KEY` and `MAIL_FROM`, for example `training@company.com`.
 
-If both are set, the mailbox is used. Then open Admin > Invite and press Send me a test email.
+If both are set, the mailbox is used. The sender name is "QMS Quest" until you change it in Admin > Course settings; people can still see the address behind it. Then open Admin > Invite and press Send me a test email.
 
 ## Because the repository is public
 

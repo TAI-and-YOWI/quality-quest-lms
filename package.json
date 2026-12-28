@@ -1,6 +1,6 @@
 {
   "name": "quality-quest-lms",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "private": true,
   "description": "Quality Quest: gamified ISO 9001:2026 awareness LMS for TAI & YOWI (BEST-TRN-001-d02)",
   "type": "module",
