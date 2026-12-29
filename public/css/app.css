@@ -185,7 +185,7 @@ input[type=text]{font:inherit;padding:10px 12px;border:1px solid var(--line);bor
 .hero .mini{color:#cfe3de}.hero details.script summary{color:var(--gold)}.hero details.script table td,.hero details.script table th{color:#e6f2ef;border-color:rgba(255,255,255,.15)}
 
 
-/* TNA additions (BEST-TRN-001-d01) */
+/* TNA additions */
 .ftag{display:inline-block;padding:3px 10px;border-radius:99px;font-size:.78rem;font-weight:800;background:#fdf1d8;color:#6a4a07;margin-top:4px}
 .ftag.pri{background:#fdeae6;color:#8a2a17}.ftag.mod{background:#fff6df;color:#6a4a07}.ftag.mine{background:#123C3A;color:#F2C14E}
 .node .ftag{background:rgba(255,255,255,.92)}.node .ftag.mine{background:#F2C14E;color:#123C3A}

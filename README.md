@@ -1,6 +1,6 @@
 # Quality Quest LMS
 
-Gamified ISO 9001:2026 awareness training for TAI & YOWI. Course document BEST-TRN-001-d02, draft for review.
+Gamified ISO 9001:2026 awareness training for TAI & YOWI. Course document BEST-TRN-001-v00, approved.
 
 > This repository can be public. Test answers and internal assessment results are encrypted in `content/private.enc`. Accounts and records are in the database, never here. **Never commit `CONTENT_KEY` or `content/private/`.**
 
